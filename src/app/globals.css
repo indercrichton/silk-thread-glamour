@@ -42,8 +42,8 @@ body {
 .age-gate {
   display: block;
   background:
-    linear-gradient(160deg, rgb(27 22 18 / 20%), rgb(27 22 18 / 72%)),
-    url("/stills/holly-evening.jpg") center 20% / cover no-repeat,
+    linear-gradient(180deg, rgb(27 22 18 / 35%), rgb(27 22 18 / 55%)),
+    url("/stills/holly-evening.jpg") center 18% / cover no-repeat,
     #1b1612;
 }
 

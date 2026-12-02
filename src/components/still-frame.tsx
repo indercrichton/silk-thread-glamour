@@ -59,7 +59,7 @@ export function StillFrame({
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent>
           <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_16rem] md:gap-6">
-            <div className="relative aspect-[3/4] bg-ink/5">
+            <div className="relative h-[min(68dvh,720px)] bg-ink/5">
               <Image
                 src={still.src}
                 alt={still.alt}
@@ -68,7 +68,7 @@ export function StillFrame({
                 className="object-contain"
               />
             </div>
-            <div className="pr-8">
+            <div className="pr-10">
               <DialogTitle>{model.name}</DialogTitle>
               <DialogDescription className="mt-2">{still.caption}</DialogDescription>
               <dl className="mt-4 space-y-2 text-sm leading-relaxed">

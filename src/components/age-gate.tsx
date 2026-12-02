@@ -4,40 +4,40 @@ export function AgeGate() {
   return (
     <>
       <div className="age-gate">
-        <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col justify-end px-6 py-10 md:justify-center md:py-16">
-          <p className="font-ui text-[11px] tracking-[0.32em] text-gold uppercase">
-            Sheer Ledger · 丝缕图志
-          </p>
-          <p className="mt-6 font-display text-7xl leading-none text-paper md:text-8xl">
-            21
-          </p>
-          <h1 className="mt-4 font-serif text-3xl leading-snug text-paper md:text-4xl">
-            这本图志只写给年满二十一岁的读者。
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-paper/80">
-            进来之后是职业棚拍的魅力与轻挑：已预约的成年模特、布好的灯、留在身上的衣服，以及能核到年龄的公开宣传照。没有可播放的视频。没有偷拍，没有隐蔽镜头。无法确认年满二十一岁的人不会出现。
-          </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <button
-              type="button"
-              className="h-12 rounded-full bg-paper px-6 font-ui text-sm tracking-wide text-ink"
-              onClick={() => {
-                localStorage.setItem("sheer-ledger-21", "yes");
-                document.documentElement.dataset.age = "yes";
-              }}
-            >
-              我已满二十一岁，进入
-            </button>
-            <button
-              type="button"
-              className="h-12 rounded-full border border-paper/40 px-6 font-ui text-sm tracking-wide text-paper"
-              onClick={() => {
-                localStorage.removeItem("sheer-ledger-21");
-                document.documentElement.dataset.age = "no";
-              }}
-            >
-              离开
-            </button>
+        <div className="mx-auto flex min-h-dvh w-full max-w-xl items-center px-5 py-10">
+          <div className="w-full rounded-sm bg-ink/88 px-6 py-8 shadow-2xl">
+            <p className="font-ui text-[11px] tracking-[0.32em] text-paper uppercase">
+              Sheer Ledger · 丝缕图志
+            </p>
+            <p className="mt-5 font-display text-7xl leading-none text-paper md:text-8xl">21</p>
+            <h1 className="mt-3 font-serif text-3xl leading-snug text-paper md:text-4xl">
+              这本图志只写给年满二十一岁的读者。
+            </h1>
+            <p className="mt-4 text-base leading-relaxed text-paper/90">
+              进来之后是职业棚拍的魅力与轻挑：已预约的成年模特、布好的灯、留在身上的衣服，以及能核到年龄的公开宣传照。没有可播放的视频。没有偷拍，没有隐蔽镜头。无法确认年满二十一岁的人不会出现。
+            </p>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <button
+                type="button"
+                className="h-12 rounded-full bg-paper px-6 font-ui text-sm tracking-wide text-ink"
+                onClick={() => {
+                  localStorage.setItem("sheer-ledger-21", "yes");
+                  document.documentElement.dataset.age = "yes";
+                }}
+              >
+                我已满二十一岁，进入
+              </button>
+              <button
+                type="button"
+                className="h-12 rounded-full border border-paper bg-ink px-6 font-ui text-sm tracking-wide text-paper"
+                onClick={() => {
+                  localStorage.removeItem("sheer-ledger-21");
+                  document.documentElement.dataset.age = "no";
+                }}
+              >
+                离开
+              </button>
+            </div>
           </div>
         </div>
       </div>

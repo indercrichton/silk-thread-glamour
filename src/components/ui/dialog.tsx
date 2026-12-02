@@ -49,13 +49,13 @@ function DialogContent({
       <DialogOverlay />
       <DialogPrimitive.Content
         className={cn(
-          "fixed top-1/2 left-1/2 z-50 w-[min(960px,calc(100%-1.5rem))] -translate-x-1/2 -translate-y-1/2 rounded-sm bg-paper p-4 shadow-2xl outline-none md:p-6",
+          "fixed top-1/2 left-1/2 z-50 flex max-h-[calc(100dvh-1.5rem)] w-[min(960px,calc(100%-1.5rem))] -translate-x-1/2 -translate-y-1/2 flex-col overflow-hidden rounded-sm bg-paper shadow-2xl outline-none",
           className,
         )}
         {...props}
       >
-        {children}
-        <DialogPrimitive.Close className="absolute top-3 right-3 inline-flex h-9 w-9 items-center justify-center rounded-full bg-ink text-paper">
+        <div className="min-h-0 flex-1 overflow-y-auto p-4 md:p-6">{children}</div>
+        <DialogPrimitive.Close className="absolute top-3 right-3 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-ink text-paper">
           <X className="h-4 w-4" />
           <span className="sr-only">关闭</span>
         </DialogPrimitive.Close>
