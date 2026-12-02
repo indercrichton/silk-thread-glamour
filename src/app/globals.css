@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f3ecdf;
+  --color-ink: #1b1612;
+  --color-green: #1c3d34;
+  --color-green-2: #2d6a56;
+  --color-garnet: #7c3040;
+  --color-gold: #9c7844;
+  --color-blush: #ead5c8;
+  --font-serif: "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", "PMingLiU", Palatino, serif;
+  --font-ui: "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-display: var(--font-fraunces), "Iowan Old Style", Palatino, serif;
+}
+
+html {
+  color-scheme: light;
+  background: var(--color-paper);
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 12% -10%, rgb(156 120 68 / 18%), transparent 32%),
+    linear-gradient(90deg, transparent 0 18px, rgb(124 48 64 / 55%) 18px 19px, transparent 19px);
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+}
+
+::selection {
+  background: #7c3040;
+  color: #f3ecdf;
+}
+
+.age-gate,
+.age-leave {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+}
+
+.age-gate {
+  display: block;
+  background:
+    linear-gradient(160deg, rgb(27 22 18 / 20%), rgb(27 22 18 / 72%)),
+    url("/stills/holly-evening.jpg") center 20% / cover no-repeat,
+    #1b1612;
+}
+
+.age-leave {
+  display: none;
+  background: var(--color-paper);
+}
+
+html[data-age="yes"] .age-gate,
+html[data-age="yes"] .age-leave,
+html[data-age="no"] .age-gate {
+  display: none;
+}
+
+html[data-age="no"] .age-leave {
+  display: block;
+}
+
+html:not([data-age="yes"]) #atlas {
+  visibility: hidden;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+.prose-ledger p + p {
+  margin-top: 1rem;
+}
