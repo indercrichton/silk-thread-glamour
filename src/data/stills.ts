@@ -7,7 +7,6 @@ export type Still = {
   caption: string;
   studio: string;
   taken: string;
-  ageAtPicture: string;
   setUrl: string;
   credit: string;
 };
@@ -22,7 +21,6 @@ export const stills: Still[] = [
     caption: "镜前的第一拍。裙子还在身上，吊带袜的边缘刚露出来。水印是 onlytease.com。",
     studio: "onlytease",
     taken: "公开目录 2026年11月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-chloe-toy-party-dress-heels-suspenders-sheer-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -36,7 +34,6 @@ export const stills: Still[] = [
     caption: "同一套试看册里更后面的一帧。轻挑在这里是顺序，不是突然的裸露：衣服先在，然后被拨开。",
     studio: "onlytease",
     taken: "公开目录 2026年11月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-chloe-toy-party-dress-heels-suspenders-sheer-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -50,7 +47,6 @@ export const stills: Still[] = [
     caption: "礼服还完整地穿在身上，开衩只让丝袜进入画面。水印是 onlytease.com。",
     studio: "onlytease",
     taken: "公开目录 2026年6月",
-    ageAtPicture: "按1986年10月14日的出生日期，此时39岁",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-holly-gibbons-black-evening-dress-sheer-pink-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -64,7 +60,6 @@ export const stills: Still[] = [
     caption: "套组标题写的是长黑裙与蓝色连裤袜。颜色先于裸体：蓝丝是这张照片的主语。",
     studio: "onlytease",
     taken: "公开目录 2026年2月",
-    ageAtPicture: "按1986年10月14日的出生日期，此时39岁",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-holly-gibbons-long-black-dress-blue-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -78,7 +73,6 @@ export const stills: Still[] = [
     caption: "套组标题是秘书窄裙与黑丝袜。布景是摆好的办公室，不是真实工位的偷拍。机位在正面，不是从领口往下看。",
     studio: "onlytease",
     taken: "公开目录 2026年1月",
-    ageAtPicture: "按1986年10月14日的出生日期，此时39岁",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-holly-gibbons-secretary-tight-skirt-black-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -92,7 +86,6 @@ export const stills: Still[] = [
     caption: "新娘是服装命题，不是一份婚礼纪录。水印是 onlytease.com。",
     studio: "onlytease",
     taken: "公开目录 2026年8月",
-    ageAtPicture: "按1988年1月19日的出生日期，此时38岁",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-natalia-forrest-bride-white-minidress-sheer-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -106,7 +99,6 @@ export const stills: Still[] = [
     caption: "光泽先被设计出来：金属面料、黑丝、厚底鞋，都在棚灯下面。",
     studio: "onlytease",
     taken: "公开目录 2026年3月",
-    ageAtPicture: "按1988年1月19日的出生日期，此时38岁",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-natalia-forrest-green-evening-dress-shiny-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -120,7 +112,6 @@ export const stills: Still[] = [
     caption: "不透明连裤袜把腿做成一整块颜色。水印是 only-opaques.com。",
     studio: "only-opaques",
     taken: "公开目录 2026年8月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl:
       "https://www.oascash.com/fhg/only-opaques-chloe-toy-patterned-miniskirt-boots-black-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -134,7 +125,6 @@ export const stills: Still[] = [
     caption: "成人的办公室角色：西装、短裙、厚底鞋。水印是 only-secretaries.com。这不是校服。",
     studio: "only-secretaries",
     taken: "公开目录 2026年4月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时31岁",
     setUrl:
       "https://www.oascash.com/fhg/only-secretaries-chloe-toy-grey-minidress-heels-black-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -148,7 +138,6 @@ export const stills: Still[] = [
     caption: "衬衫扣着，外套敞着，机位在正面。水印是 only-secretaries.com。",
     studio: "only-secretaries",
     taken: "公开目录 2026年11月",
-    ageAtPicture: "按1986年10月14日的出生日期，此时40岁",
     setUrl:
       "https://www.oascash.com/fhg/only-secretaries-holly-gibbons-black-miniskirt-heels-sheer-black-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -162,7 +151,6 @@ export const stills: Still[] = [
     caption: "这一帧的主语是缎面。套组标题还写了高跟鞋和肉色连裤袜，首帧没有把丝袜放进画面，这里也不补写看不见的东西。水印是 onlysilkandsatin.com。",
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年10月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl:
       "https://www.oascash.com/fhg/onlysilkandsatin-chloe-toy-red-miniskirt-heels-sheer-beige-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -176,7 +164,6 @@ export const stills: Still[] = [
     caption: "衬衫穿在身上，领口只开到锁骨附近，机位是正面全身。这是着衣的办公室套图，不是下视领口。水印是 onlysilkandsatin.com。",
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年2月",
-    ageAtPicture: "按1988年1月19日的出生日期，此时38岁",
     setUrl:
       "https://www.oascash.com/fhg/onlysilkandsatin-natalia-forrest-secretary-shiny-black-skirt-sheer-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
@@ -190,7 +177,6 @@ export const stills: Still[] = [
     caption: "同一出版传统里更靠近裸体的一档。这张首帧仍然是蕾丝长裙，不是无保留的裸照。水印是 art-lingerie.com。",
     studio: "art-lingerie",
     taken: "公开目录 2026年7月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl:
       "https://www.oascash.com/fhg/art-lingerie-chloe-toy-lace-dress-high-heels-patterned-stockings/",
     credit: "Art-Lingerie 公开试看册，水印保留",
@@ -204,7 +190,6 @@ export const stills: Still[] = [
     caption: "套组标题写的是连裤袜叠在长筒袜外面。首帧主要看见外层光泽和蕾丝裙，看不清的叠层就不假装已经看见。水印是 Layered-Nylons.com。",
     studio: "layered-nylons",
     taken: "公开目录 2026年9月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl:
       "https://www.oascash.com/fhg/layered-nylons-chloe-toy-evening-dress-beige-pantyhose-over-stockings/",
     credit: "Layered-Nylons 公开试看册，水印保留",
@@ -218,7 +203,6 @@ export const stills: Still[] = [
     caption: "同一套的第二帧。裙子还没脱掉，吊带和袜口成为画面的线。水印 onlytease.com。",
     studio: "onlytease",
     taken: "公开目录 2026年11月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl: "https://www.oascash.com/fhg/only-tease-chloe-toy-party-dress-heels-suspenders-sheer-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -231,7 +215,6 @@ export const stills: Still[] = [
     caption: "同一套晚装的第二帧。开衩和抬起的腿让粉色丝袜成为颜色。水印 onlytease.com。",
     studio: "onlytease",
     taken: "公开目录 2026年6月",
-    ageAtPicture: "按1986年10月14日的出生日期，此时39岁",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-black-evening-dress-sheer-pink-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -244,7 +227,6 @@ export const stills: Still[] = [
     caption: "同一套的背面。蓝丝从裙摆下面接出来。水印 onlytease.com。",
     studio: "onlytease",
     taken: "公开目录 2026年2月",
-    ageAtPicture: "按1986年10月14日的出生日期，此时39岁",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-long-black-dress-blue-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -257,7 +239,6 @@ export const stills: Still[] = [
     caption: "同一套秘书造型的侧面。办公桌和百叶窗都是布景。水印 onlytease.com。",
     studio: "onlytease",
     taken: "公开目录 2026年1月",
-    ageAtPicture: "按1986年10月14日的出生日期，此时39岁",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-secretary-tight-skirt-black-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -270,7 +251,6 @@ export const stills: Still[] = [
     caption: "同一套新娘造型的侧面。头纱、蕾丝和肉色丝袜叠在一起。水印 onlytease.com。",
     studio: "onlytease",
     taken: "公开目录 2026年8月",
-    ageAtPicture: "按1988年1月19日的出生日期，此时38岁",
     setUrl: "https://www.oascash.com/fhg/only-tease-natalia-forrest-bride-white-minidress-sheer-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -283,7 +263,6 @@ export const stills: Still[] = [
     caption: "同一套的第二帧。金属面料和黑丝在棚灯下分开两层光泽。水印 onlytease.com。",
     studio: "onlytease",
     taken: "公开目录 2026年3月",
-    ageAtPicture: "按1988年1月19日的出生日期，此时38岁",
     setUrl: "https://www.oascash.com/fhg/only-tease-natalia-forrest-green-evening-dress-shiny-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -296,7 +275,6 @@ export const stills: Still[] = [
     caption: "同一套的背面。不透明黑连裤袜把腿收成一整块。水印 only-opaques.com。",
     studio: "only-opaques",
     taken: "公开目录 2026年8月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl: "https://www.oascash.com/fhg/only-opaques-chloe-toy-patterned-miniskirt-boots-black-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -309,7 +287,6 @@ export const stills: Still[] = [
     caption: "同一套办公室造型的背面。西装和厚底鞋把格子短裙留在成人角色里。水印 only-secretaries.com。",
     studio: "only-secretaries",
     taken: "公开目录 2026年4月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时31岁",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-chloe-toy-grey-minidress-heels-black-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -322,7 +299,6 @@ export const stills: Still[] = [
     caption: "同一套的侧面。丝袜的后缝被棚灯照出来。水印 only-secretaries.com。",
     studio: "only-secretaries",
     taken: "公开目录 2026年11月",
-    ageAtPicture: "按1986年10月14日的出生日期，此时40岁",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-holly-gibbons-black-miniskirt-heels-sheer-black-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -335,7 +311,6 @@ export const stills: Still[] = [
     caption: "另一套秘书布景：砖墙、百叶窗和办公桌都是摆的。水印 only-secretaries.com。",
     studio: "only-secretaries",
     taken: "公开目录 2026年1月",
-    ageAtPicture: "按1988年1月19日的出生日期，文件在1月；她1月19日满38岁，整月都已超过37岁",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-natalia-forrest-green-minidress-heels-beige-stockings/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -348,7 +323,6 @@ export const stills: Still[] = [
     caption: "同一套的下一帧。首帧没进画的丝袜和高跟鞋在这里出现。水印 onlysilkandsatin.com。",
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年10月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-chloe-toy-red-miniskirt-heels-sheer-beige-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -361,7 +335,6 @@ export const stills: Still[] = [
     caption: "同一套的侧面。衬衫仍然扣着，机位仍是侧面全身，不是从领口往下看。水印 onlysilkandsatin.com。",
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年2月",
-    ageAtPicture: "按1988年1月19日的出生日期，此时38岁",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-natalia-forrest-secretary-shiny-black-skirt-sheer-pantyhose/",
     credit: "OT Publishing 公开试看册，水印保留",
   },
@@ -374,7 +347,6 @@ export const stills: Still[] = [
     caption: "同一套的背面。蕾丝长裙仍穿在身上。水印 art-lingerie.com。",
     studio: "art-lingerie",
     taken: "公开目录 2026年7月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl: "https://www.oascash.com/fhg/art-lingerie-chloe-toy-lace-dress-high-heels-patterned-stockings/",
     credit: "Art-Lingerie 公开试看册，水印保留",
   },
@@ -387,7 +359,6 @@ export const stills: Still[] = [
     caption: "同一套的正面。外层丝袜的光泽清楚，套组标题里的第二层仍然不在这张图里假装看见。水印 Layered-Nylons.com。",
     studio: "layered-nylons",
     taken: "公开目录 2026年9月",
-    ageAtPicture: "按1994年5月24日的出生日期，此时32岁",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-chloe-toy-evening-dress-beige-pantyhose-over-stockings/",
     credit: "Layered-Nylons 公开试看册，水印保留",
   },
@@ -400,7 +371,6 @@ export const stills: Still[] = [
     caption: "另一套叠穿命题的首帧。短裙和丝袜是主体。水印 Layered-Nylons.com。",
     studio: "layered-nylons",
     taken: "公开目录 2026年10月",
-    ageAtPicture: "按1986年10月14日的出生日期，10月14日满40岁；此目录月份她已39岁或刚满40岁",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-holly-gibbons-tight-minidress-pantyhose-over-stockings/",
     credit: "Layered-Nylons 公开试看册，水印保留",
   },
@@ -413,7 +383,6 @@ export const stills: Still[] = [
     caption: "同一套的背面。袜口上沿看得见，第二层若被挡住就不另作描述。水印 Layered-Nylons.com。",
     studio: "layered-nylons",
     taken: "公开目录 2026年10月",
-    ageAtPicture: "按1986年10月14日的出生日期，10月14日满40岁；此目录月份她已39岁或刚满40岁",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-holly-gibbons-tight-minidress-pantyhose-over-stockings/",
     credit: "Layered-Nylons 公开试看册，水印保留",
   },
@@ -426,7 +395,6 @@ export const stills: Still[] = [
     caption: "美国海报传统的公开肖像，用来对照后来的英国棚拍，不是 OnlyTease 的照片。",
     studio: "pinup",
     taken: "二十世纪中叶的宣传肖像；文件页未写明快门日",
-    ageAtPicture: "生于1923年4月22日，海报生涯时已成年",
     setUrl: "https://commons.wikimedia.org/wiki/File:Bettie_Page-2.jpg",
     credit:
       "CMG Worldwide 授权释放；Wikimedia Commons File:Bettie Page-2.jpg；CC BY-SA 3.0。Jan Arkesteijn 做过旋转、裁切和对比度调整，本站未再改像素。",

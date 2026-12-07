@@ -10,14 +10,14 @@ export const lineage: LineageEvent[] = [
   {
     year: "1950年代",
     title: "海报面对镜头",
-    text: "Bettie Page 生于1923年4月22日。1955年1月她是《花花公子》的月份海报女郎，当时31岁。这一支美国海报后来被“古典”这个词反复引用。",
+    text: "1955年1月她是《花花公子》的月份海报女郎。这一支美国海报后来被“古典”这个词反复引用。",
     href: "/studios/pinup",
     studio: "pinup",
   },
   {
     year: "1957",
     title: "Kamera 在杰拉德街创刊",
-    text: "Pamela Green（1929年3月28日生）和 George Harrison Marks 在伦敦苏荷创办月度画报。五周内售出十五万册。1968年停刊。1957年 Green 28岁。",
+    text: "Pamela Green 和 George Harrison Marks 在伦敦苏荷创办月度画报。五周内售出十五万册。1968年停刊。",
     href: "/studios/kamera",
     studio: "kamera",
   },

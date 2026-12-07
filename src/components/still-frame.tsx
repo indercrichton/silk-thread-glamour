@@ -52,7 +52,7 @@ export function StillFrame({
           <p className="font-serif text-xl text-ink">{model.name}</p>
           <p className="text-sm leading-relaxed text-ink/70">{still.wardrobe}</p>
           <p className="font-ui text-[11px] tracking-wide text-ink/50">
-            {still.taken} · {still.ageAtPicture}
+            {still.taken}
           </p>
         </figcaption>
       ) : null}
@@ -77,14 +77,6 @@ export function StillFrame({
                     服装
                   </dt>
                   <dd>{still.wardrobe}</dd>
-                </div>
-                <div>
-                  <dt className="font-ui text-[11px] tracking-[0.16em] text-garnet uppercase">
-                    年龄
-                  </dt>
-                  <dd>
-                    {model.born}。{still.ageAtPicture}
-                  </dd>
                 </div>
                 <div>
                   <dt className="font-ui text-[11px] tracking-[0.16em] text-garnet uppercase">

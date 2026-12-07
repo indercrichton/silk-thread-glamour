@@ -41,7 +41,7 @@ export default function ColophonPage() {
             ))}
           </ul>
           <p className="mt-6 text-sm leading-relaxed text-ink/70">
-            出生日期分别核对 IMDb、Wikidata 与 IAFD。三处不一致、或只能在盗版打包站上见到的日期，人物直接不收。价格、张数和模特总数会变，除了出版者关于页里作为存档说明写下的 Only-Costumes 数字，其余不引用。
+            IMDb、Wikidata 与 IAFD 对不上，或只能在盗版打包站上见到的，人物直接不收。价格、张数和模特总数会变，除了出版者关于页里作为存档说明写下的 Only-Costumes 数字，其余不引用。
           </p>
         </section>
         <section>

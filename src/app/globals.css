@@ -32,42 +32,6 @@ body {
   color: #f3ecdf;
 }
 
-.age-gate,
-.age-leave {
-  position: fixed;
-  inset: 0;
-  z-index: 60;
-}
-
-.age-gate {
-  display: block;
-  background:
-    linear-gradient(180deg, rgb(27 22 18 / 35%), rgb(27 22 18 / 55%)),
-    url("/stills/holly-evening.jpg") center 18% / cover no-repeat,
-    #1b1612;
-}
-
-.age-leave {
-  display: none;
-  background: var(--color-paper);
-}
-
-html[data-age="yes"] .age-gate,
-html[data-age="yes"] .age-leave,
-html[data-age="no"] .age-gate {
-  display: none;
-}
-
-html[data-age="no"] .age-leave {
-  display: block;
-}
-
-html:not([data-age="yes"]) #atlas {
-  visibility: hidden;
-  height: 100dvh;
-  overflow: hidden;
-}
-
 a {
   text-underline-offset: 3px;
 }

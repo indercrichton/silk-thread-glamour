@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { Fraunces } from "next/font/google";
-import Script from "next/script";
-import { AgeGate } from "@/components/age-gate";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
@@ -18,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s · 丝缕图志",
   },
   description:
-    "给年满二十一岁读者的视觉图志：职业棚拍里的英国魅力与轻挑，工作室、风格和已核年龄的公开宣传照。",
+    "职业棚拍里的英国魅力与轻挑：工作室、风格和公开宣传照。",
 };
 
 export default function RootLayout({
@@ -37,10 +35,6 @@ export default function RootLayout({
         />
       </head>
       <body className={fraunces.variable}>
-        <Script id="age-gate" strategy="beforeInteractive">
-          {`try{if(localStorage.getItem("sheer-ledger-21")==="yes")document.documentElement.dataset.age="yes"}catch(e){}`}
-        </Script>
-        <AgeGate />
         <div id="atlas">
           <SiteHeader />
           {children}

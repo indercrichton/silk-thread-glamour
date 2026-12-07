@@ -54,8 +54,8 @@ export function SiteHeader() {
       ...models.map((model) => ({
         href: `/people#${model.slug}`,
         title: model.name,
-        hint: "已核年龄的人物",
-        hay: `${model.name} ${model.born}`,
+        hint: "人物",
+        hay: model.name,
       })),
       ...stills.map((still) => ({
         href: `/studios/${still.studio}`,

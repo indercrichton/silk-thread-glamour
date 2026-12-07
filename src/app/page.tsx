@@ -47,7 +47,7 @@ export default function HomePage() {
           <h1 className="mt-4 max-w-3xl font-display text-5xl leading-[0.95] md:text-7xl">
             人在画面中央。
             <span className="mt-2 block text-3xl leading-snug text-paper/90 md:text-4xl">
-              职业棚拍的魅力与轻挑，从已核过年龄的官方试看开始看。
+              职业棚拍的魅力与轻挑，从官方试看开始看。
             </span>
           </h1>
           <div className="mt-8 flex flex-wrap gap-3">
@@ -92,7 +92,6 @@ export default function HomePage() {
         <div className="relative grid gap-6 px-5 py-12 md:grid-cols-[1fr_1.2fr] md:px-10">
           <h2 className="font-serif text-3xl">先说清不收什么</h2>
           <ul className="space-y-3 text-sm leading-relaxed text-paper/90">
-            <li>无法确认拍摄时已满二十一岁的人，整个人省略。</li>
             <li>偷拍、隐蔽镜头、裙底、未经同意的街拍，不收录也不链接。</li>
             <li>学院制服、啦啦队和其他校园编码，不拿来当背景。</li>
             <li>没有播放器，没有下载，没有会员区的整套图。</li>
