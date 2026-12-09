@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { moreSets } from "@/data/more-sets";
 import { studios, threads } from "@/data/studios";
 import { PhotoCard } from "@/components/photo-card";
 import { cn } from "@/lib/utils";
@@ -46,22 +47,34 @@ export function StudioBrowser() {
             />
           );
         })}
+        {thread === "全部"
+          ? moreSets.slice(0, 2).map((set) => (
+              <PhotoCard
+                key={set.stillId}
+                stillId={set.stillId}
+                frames={[...set.frames]}
+                href={set.href}
+                kicker={set.kicker}
+                title={set.title}
+                text={set.text}
+              />
+            ))
+          : null}
       </div>
       {visible.some((studio) => studio.stills.length === 0) ? (
-      <section className="border-t border-ink/10 px-5 py-8 md:px-10">
-        <h2 className="font-serif text-2xl">没有本档宣传照</h2>
-        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-          {visible.filter((studio) => studio.stills.length === 0).map((studio) => (
-            <li key={studio.slug}>
-              <Link href={`/studios/${studio.slug}`} className="block border border-ink/15 px-4 py-3">
-                <span className="font-ui text-[11px] tracking-[0.16em] text-garnet uppercase">{studio.years}</span>
-                <span className="mt-1 block font-serif text-2xl">{studio.name}</span>
-                <span className="mt-1 block text-sm text-ink/70">{studio.gloss}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+        <p className="px-5 py-5 text-sm leading-relaxed text-ink/70 md:px-10">
+          {visible
+            .filter((studio) => studio.stills.length === 0)
+            .map((studio, index) => (
+              <span key={studio.slug}>
+                {index > 0 ? "、" : null}
+                <Link href={`/studios/${studio.slug}`} className="underline decoration-ink/30">
+                  {studio.name}
+                </Link>
+              </span>
+            ))}
+          没有核到属于它们自己的宣传照，所以不放进照片格子。
+        </p>
       ) : null}
     </div>
   );

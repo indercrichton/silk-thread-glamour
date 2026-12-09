@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { moreSets } from "@/data/more-sets";
 import { studios, threads } from "@/data/studios";
 import { PhotoCard } from "@/components/photo-card";
 import { cn } from "@/lib/utils";
@@ -48,6 +49,22 @@ export function StyleMap() {
             </div>
           );
         })}
+        {moreSets.map((set) => {
+          const on = thread === "全部" || (set.threads as readonly string[]).includes(thread);
+          return (
+            <div key={set.stillId} className="relative">
+              <PhotoCard
+                stillId={set.stillId}
+                frames={[...set.frames]}
+                href={set.href}
+                kicker={set.kicker}
+                title={set.title}
+                text={set.text}
+              />
+              {on ? null : <span className="pointer-events-none absolute inset-0 bg-ink/55" />}
+            </div>
+          );
+        })}
         <div className="relative">
           <PhotoCard
             stillId="holly-officegirl"
@@ -62,26 +79,18 @@ export function StyleMap() {
           )}
         </div>
       </div>
-      <section className="border-t border-ink/10 px-5 py-8 md:px-10">
-        <h2 className="font-serif text-2xl">没有本档宣传照</h2>
-        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink/70">
-          这些名字能核到出版记录。没有找到可以确认属于它们自己的宣传照，所以不借用别人的肖像，也不把同一张脸铺开。
-        </p>
-        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-          {unnamed.map((studio) => {
-            const on = thread === "全部" || studio.threads.includes(thread);
-            return (
-              <li key={studio.slug} className={cn(on ? "opacity-100" : "opacity-45")}>
-                <Link href={`/studios/${studio.slug}`} className="block border border-ink/15 px-4 py-3">
-                  <span className="font-ui text-[11px] tracking-[0.16em] text-garnet uppercase">{studio.years}</span>
-                  <span className="mt-1 block font-serif text-2xl">{studio.name}</span>
-                  <span className="mt-1 block text-sm text-ink/70">{studio.gloss}。档案里写了原因。</span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
+      <p className="px-5 py-5 text-sm leading-relaxed text-ink/70 md:px-10">
+        {unnamed.map((studio, index) => (
+          <span key={studio.slug}>
+            {index > 0 ? "、" : null}
+            <Link href={`/studios/${studio.slug}`} className="underline decoration-ink/30">
+              {studio.name}
+            </Link>
+          </span>
+        ))}
+        {" "}
+        有出版记录，没有核到属于它们自己的宣传照，所以不放进照片格子。
+      </p>
     </div>
   );
 }
