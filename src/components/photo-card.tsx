@@ -37,7 +37,7 @@ export function PhotoCard({
         sizes="(max-width: 768px) 100vw, 33vw"
         className="object-cover transition duration-700 group-hover:scale-[1.03]"
       />
-      <span className="absolute inset-0 bg-gradient-to-t from-ink via-ink/25 to-ink/10" />
+      <span className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/15 to-transparent" />
       <span className="relative flex h-full min-h-80 flex-col justify-end p-5">
         {extras.length > 0 ? (
           <span className="mb-3 flex gap-1.5">

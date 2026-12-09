@@ -65,7 +65,7 @@ export const terms: Term[] = [
     paragraphs: [
       "连裤袜把腿收成连续的颜色。蓝色、肉色、黑色，在棚灯下会变成不同的材质，而不只是“有没有穿袜子”。Holly Gibbons 那套长黑裙把蓝色连裤袜留在裙摆下面，颜色就是命题。",
     ],
-    stills: ["holly-blue", "holly-blue-2", "nat-green", "nat-green-2", "holly-pattern", "nat-opaque", "honour-silk"],
+    stills: ["holly-blue", "holly-blue-2", "nat-green", "nat-green-2", "holly-pattern", "nat-opaque", "honour-silk", "oc-chloe-olive", "oc-honour-peach", "os-holly-purple"],
     studios: ["onlytease", "only-opaques"],
   },
   {
@@ -103,7 +103,7 @@ export const terms: Term[] = [
       "吊袜带是结构，不是装饰性的偶然。Chloe Toy 那套 OnlyTease 试看册的后一帧，裙子拉开，吊带才成为画面中央的线条。银色短裙那一套也是同样的顺序：第一帧裙子还在，后面一帧才看见粉色吊带。",
       "Art-Lingerie 的公开帧里，粉色一套把吊带和丝袜同时放进画面；蓝色一套的侧面也能看见吊带。绿色蕾丝那套只看见蕾丝袜口，就不把袜口说成吊带。",
     ],
-    stills: ["chloe-reveal", "chloe-silver", "chloe-silver-2", "chloe-art-pink", "honour-blue-2"],
+    stills: ["chloe-reveal", "chloe-silver", "chloe-silver-2", "chloe-art-pink", "honour-blue-2", "oc-nat-lace", "oc-honour-police"],
     studios: ["onlytease", "art-lingerie"],
   },
   {
@@ -206,7 +206,7 @@ export const terms: Term[] = [
       "联盟站的公开试看按“某人、某种衣服”来命名一套。同一套里有首帧，也有后面的帧。OnlyTease 那套灰色短裙的第一帧和第三帧，就是同一套里的两个时间点。",
       "读一套的方法在单独的页面：预约、授权、服装、灯、顺序、然后才是付费图库。公开试看册只是这套流程露在外面的几张。",
     ],
-    stills: ["chloe-party", "chloe-reveal", "chloe-silver", "chloe-silver-2", "honour-dress", "honour-dress-2"],
+    stills: ["chloe-party", "chloe-reveal", "chloe-silver", "chloe-silver-2", "honour-dress", "honour-dress-2", "oc-chloe-cowboy", "os-chloe-yoga"],
     studios: ["onlytease", "onlyallsites"],
   },
   {
@@ -271,7 +271,7 @@ export const terms: Term[] = [
       "Only-Costumes 的关于页自己列出了学院制服和啦啦队。外观如果在借用未成年的身份，就不放入影像。",
       "秘书、空乘、晚装、新娘，是成人角色。格子短裙如果和西装、厚底鞋、办公室布景一起出现，按成人秘书来读；一旦标题或造型写成学院制服，就整套排除。",
     ],
-    stills: ["chloe-sec", "honour-suit", "holly-officegirl"],
+    stills: ["chloe-sec", "honour-suit", "holly-officegirl", "oc-honour-police"],
     studios: ["only-costumes", "only-secretaries"],
   },
   {

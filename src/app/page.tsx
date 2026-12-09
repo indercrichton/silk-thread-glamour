@@ -24,6 +24,11 @@ const rows = [
     text: "艺术裸体站的蕾丝，和叠穿站里看得见的那一层。看不清的第二层不写进图说。",
     ids: ["honour-blue", "honour-green", "chloe-art-pink", "chloe-layer-short", "nat-layer", "holly-layer-b"],
   },
+  {
+    title: "服装与运动",
+    text: "Only-Costumes 和 Only-Sportswear 官方站上的档案宣传图。学院制服和格子裙不在这里。",
+    ids: ["oc-honour-police", "oc-chloe-cowboy", "oc-holly-barre", "os-holly-weights", "os-chloe-yoga", "os-honour-gym"],
+  },
 ];
 
 export default function HomePage() {
