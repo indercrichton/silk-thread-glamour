@@ -28,10 +28,12 @@ export function StyleMap() {
       <div className="grid sm:grid-cols-2 lg:grid-cols-3">
         {studios.map((studio) => {
           const on = studio.threads.includes(thread);
+          const frames = studio.stills.filter((id) => !id.endsWith("-2"));
           return (
             <div key={studio.slug} className={cn("transition", on ? "opacity-100" : "opacity-40")}>
               <PhotoCard
-                stillId={studio.stills[0] ?? studio.cover ?? "holly-evening"}
+                stillId={frames[0] ?? studio.cover ?? "holly-evening"}
+                frames={frames.slice(0, 4)}
                 href={`/studios/${studio.slug}`}
                 kicker={studio.years}
                 title={studio.name}
@@ -42,11 +44,12 @@ export function StyleMap() {
         })}
         <div className={cn(thread === "秘书" || thread === "全站" ? "opacity-100" : "opacity-40")}>
           <PhotoCard
-            stillId="nat-silk"
+            stillId="holly-officegirl"
+            frames={["holly-officegirl", "honour-suit", "nat-silk-sec", "nat-sec-pink"]}
             href="/downblouse"
             kicker="机位，不是品牌"
             title="下视领口"
-            text="这张是正面的着衣棚拍，用来对照那个从领口上方看下去的角度。不链接偷拍。"
+            text="这几张都是正面的着衣棚拍，用来对照那个从领口上方看下去的角度。不链接偷拍。"
           />
         </div>
       </div>

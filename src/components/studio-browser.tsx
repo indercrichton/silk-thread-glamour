@@ -31,16 +31,20 @@ export function StudioBrowser() {
         ))}
       </div>
       <div className="grid sm:grid-cols-2 xl:grid-cols-3">
-        {visible.map((studio) => (
-          <PhotoCard
-            key={studio.slug}
-            stillId={studio.stills[0] ?? studio.cover ?? "holly-evening"}
-            href={`/studios/${studio.slug}`}
-            kicker={studio.years}
-            title={studio.name}
-            text={studio.stills[0] ? studio.gloss : (studio.coverNote ?? studio.gloss)}
-          />
-        ))}
+        {visible.map((studio) => {
+          const frames = studio.stills.filter((id) => !id.endsWith("-2"));
+          return (
+            <PhotoCard
+              key={studio.slug}
+              stillId={frames[0] ?? studio.cover ?? "holly-evening"}
+              frames={frames.slice(0, 4)}
+              href={`/studios/${studio.slug}`}
+              kicker={studio.years}
+              title={studio.name}
+              text={studio.stills[0] ? studio.gloss : (studio.coverNote ?? studio.gloss)}
+            />
+          );
+        })}
       </div>
     </div>
   );

@@ -6,28 +6,28 @@ import { getStill, stills } from "@/data/stills";
 const rows = [
   {
     title: "晚装与轻挑",
-    text: "同一套里先穿上，再拨开。每行都是公开试看册的不同帧。",
-    ids: ["chloe-party", "chloe-party-2", "chloe-reveal", "holly-evening", "holly-evening-2"],
+    text: "同一套里先穿上，再拨开。每一格都是出版者公开试看册里的不同作品。",
+    ids: ["chloe-party", "chloe-silver", "holly-evening-2", "honour-dress", "nat-skirt", "holly-pattern"],
   },
   {
     title: "丝袜的颜色",
-    text: "粉色、蓝色、肉色、不透明的黑。颜色本身就是这套图的句子。",
-    ids: ["holly-blue", "holly-blue-2", "nat-green", "nat-green-2", "chloe-opaque", "chloe-opaque-2"],
+    text: "白、蓝、肉色、不透明的黑。颜色本身就是这套图的句子。",
+    ids: ["holly-pattern", "holly-blue", "nat-green", "holly-opaque", "nat-opaque", "chloe-opaque"],
   },
   {
     title: "秘书与缎面",
     text: "办公室是布景。衬衫扣着。缎面吃光。",
-    ids: ["holly-blazer", "holly-office", "nat-sec", "chloe-silk", "chloe-silk-2", "nat-silk"],
+    ids: ["honour-suit", "holly-officegirl", "chloe-sec-pink", "nat-sec-pink", "honour-silk", "nat-silk-shine"],
   },
   {
-    title: "叠穿与蕾丝",
-    text: "邻接的两档：丝袜叠丝袜，以及仍穿着蕾丝长裙的艺术裸体站。",
-    ids: ["chloe-layer", "chloe-layer-2", "holly-layer", "holly-layer-2", "chloe-art", "chloe-art-2"],
+    title: "蕾丝、吊带与叠穿",
+    text: "艺术裸体站的蕾丝，和叠穿站里看得见的那一层。看不清的第二层不写进图说。",
+    ids: ["honour-blue", "honour-green", "chloe-art-pink", "chloe-layer-short", "nat-layer", "holly-layer-b"],
   },
 ];
 
 export default function HomePage() {
-  const hero = getStill("holly-evening-2");
+  const hero = getStill("nat-silk-shine");
   return (
     <main>
       <section className="relative min-h-[92vh] overflow-hidden bg-ink text-paper">
@@ -82,7 +82,7 @@ export default function HomePage() {
 
       <section className="relative min-h-[46vh] overflow-hidden text-paper">
         <Image
-          src={stills.find((item) => item.id === "nat-bride")!.src}
+          src={stills.find((item) => item.id === "holly-officegirl")!.src}
           alt=""
           fill
           sizes="100vw"
@@ -94,7 +94,7 @@ export default function HomePage() {
           <ul className="space-y-3 text-sm leading-relaxed text-paper/90">
             <li>偷拍、隐蔽镜头、裙底、未经同意的街拍，不收录也不链接。</li>
             <li>学院制服、啦啦队和其他校园编码，不拿来当背景。</li>
-            <li>没有播放器，没有下载，没有会员区的整套图。</li>
+            <li>没有整片，没有下载，没有会员区的整套图。公开试看册里没有官方短预告，这里也不放播放器。</li>
           </ul>
         </div>
       </section>

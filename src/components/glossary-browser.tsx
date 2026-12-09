@@ -41,16 +41,20 @@ export function GlossaryBrowser() {
         </div>
       </div>
       <div className="grid sm:grid-cols-2 xl:grid-cols-3">
-        {visible.map((term) => (
-          <PhotoCard
-            key={term.slug}
-            stillId={term.stills[0] ?? "chloe-party"}
-            href={`/glossary/${term.slug}`}
-            kicker={term.en}
-            title={term.title}
-            text={term.summary}
-          />
-        ))}
+        {visible.map((term) => {
+          const frames = term.stills.filter((id) => !id.endsWith("-2"));
+          return (
+            <PhotoCard
+              key={term.slug}
+              stillId={frames[0] ?? term.stills[0] ?? "chloe-party"}
+              frames={frames.slice(0, 4)}
+              href={`/glossary/${term.slug}`}
+              kicker={term.en}
+              title={term.title}
+              text={term.summary}
+            />
+          );
+        })}
       </div>
       {visible.length === 0 ? <p className="px-6 py-16 text-ink/60">词表里没有这个碎片。</p> : null}
     </div>

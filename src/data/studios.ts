@@ -56,7 +56,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.onlytease.com/",
     urlLabel: "打开 OnlyTease 官方站",
-    stills: ["chloe-party", "chloe-party-2", "chloe-reveal", "holly-evening", "holly-evening-2", "holly-blue", "holly-blue-2", "holly-office", "holly-office-2", "nat-bride", "nat-bride-2", "nat-green", "nat-green-2"],
+    stills: ["chloe-party", "chloe-party-2", "chloe-reveal", "chloe-silver", "chloe-silver-2", "holly-evening", "holly-evening-2", "holly-blue", "holly-blue-2", "holly-pattern", "holly-pattern-2", "holly-office", "holly-office-2", "holly-officegirl", "holly-officegirl-2", "nat-bride", "nat-bride-2", "nat-green", "nat-green-2", "nat-skirt", "nat-skirt-2", "honour-dress", "honour-dress-2"],
     terms: ["tease", "stockings", "set", "heels", "secretary"],
   },
   {
@@ -100,7 +100,7 @@ export const studios: Studio[] = [
     summary: "联盟目录写明：献给不透明长筒袜和连裤袜，2007年4月上线。",
     paragraphs: [
       "透明丝袜让皮肤从网格里透出来；不透明连裤袜把腿收成一块颜色。Only-Opaques 把这个差别做成整站，而不是一套里的偶然服装。",
-      "公开试看册的首帧可以很日常：针织衫、短裙、短靴，加上一条完全不透的黑连裤袜。轻挑不一定要从内衣开始。",
+      "公开试看册不止一套。针织裙、红短裙、过膝靴，各是一套。看得见的服装按那一帧写，标题里有、画面里没有的丝袜不补。",
     ],
     limits: ["会员图库不在这里。只放公开首帧。"],
     facts: [
@@ -110,7 +110,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.only-opaques.com/",
     urlLabel: "打开 Only-Opaques 官方站",
-    stills: ["chloe-opaque", "chloe-opaque-2"],
+    stills: ["chloe-opaque", "chloe-opaque-2", "chloe-opaque-boot", "chloe-opaque-boot-2", "holly-opaque", "holly-opaque-2", "nat-opaque", "nat-opaque-2"],
     terms: ["opaques", "pantyhose", "denier"],
   },
   {
@@ -140,7 +140,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.only-secretaries.com/",
     urlLabel: "打开 Only-Secretaries 官方站",
-    stills: ["holly-blazer", "holly-blazer-2", "chloe-sec", "chloe-sec-2", "nat-sec", "holly-office", "holly-office-2"],
+    stills: ["holly-blazer", "holly-blazer-2", "chloe-sec", "chloe-sec-2", "chloe-sec-pink", "chloe-sec-pink-2", "nat-sec", "nat-sec-pink", "nat-sec-pink-2", "honour-suit", "honour-suit-2", "holly-office", "holly-office-2"],
     terms: ["secretary", "stockings", "downblouse"],
   },
   {
@@ -163,7 +163,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.onlysilkandsatin.com/",
     urlLabel: "打开 OnlySilkAndSatin 官方站",
-    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2"],
+    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2", "nat-silk-sec", "nat-silk-sec-2", "nat-silk-shine", "nat-silk-shine-2", "honour-silk", "honour-silk-2"],
     terms: ["silk", "secretary", "lighting"],
   },
   {
@@ -177,7 +177,7 @@ export const studios: Studio[] = [
       "同一出版传统里更靠近艺术裸体的一站：蕾丝、长筒袜，以及新闻稿所说的着丝袜的裸体。",
     paragraphs: [
       "日期有两份公开记录，本图志并列，不选一个假装唯一。联盟目录写2009年5月上线。2010年2月1日的公司新闻稿则宣布 OTCash 推出 Art-Lingerie，并引负责人 Paul L 的话，称它是 OnlyTease 的自然延伸：他们熟悉丝袜，于是把范围扩到模特穿着丝袜的艺术裸体。",
-      "新闻稿点了若干当时已在行业里工作的名字。那些名字里，没有放进本辑的人物就不出现。这里放的是2026年公开试看册里的一张蕾丝长裙。",
+      "新闻稿点了若干当时已在行业里工作的名字。那些名字里，没有放进本辑的人物就不出现。画面用的是公开试看册：2026年 Chloe Toy 的蕾丝长裙，2025年她的一套粉色内衣，以及 Honour May 的蓝、绿两套蕾丝。",
     ],
     limits: [
       "这是邻接的裸体传统，不是 OnlyTease 那种把衣服留到最后的轻挑。",
@@ -194,7 +194,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.art-lingerie.com/",
     urlLabel: "打开 Art-Lingerie 官方站",
-    stills: ["chloe-art", "chloe-art-2"],
+    stills: ["chloe-art", "chloe-art-2", "chloe-art-pink", "chloe-art-pink-2", "honour-blue", "honour-blue-2", "honour-green", "honour-green-2"],
     terms: ["art-nude", "stockings", "tease"],
   },
   {
@@ -217,7 +217,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.layered-nylons.com/",
     urlLabel: "打开 Layered-Nylons 官方站",
-    stills: ["chloe-layer", "chloe-layer-2", "holly-layer", "holly-layer-2"],
+    stills: ["chloe-layer", "chloe-layer-2", "chloe-layer-short", "chloe-layer-short-2", "holly-layer", "holly-layer-2", "holly-layer-b", "holly-layer-b-2", "nat-layer", "nat-layer-2"],
     terms: ["layered", "pantyhose", "stockings"],
   },
   {

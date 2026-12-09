@@ -12,7 +12,7 @@ export default function PeoplePage() {
       <Mast
         stillId="nat-bride-2"
         kicker="人物"
-        title="四个人。"
+        title="五个人。"
         lede="每个人下面是多套公开宣传照，不是一张头像。"
       />
       <div className="space-y-16 px-5 py-10 md:px-10">
