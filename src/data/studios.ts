@@ -56,7 +56,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.onlytease.com/",
     urlLabel: "打开 OnlyTease 官方站",
-    stills: ["chloe-party", "chloe-party-2", "chloe-reveal", "holly-evening", "holly-evening-2", "holly-blue", "holly-blue-2", "holly-office", "holly-office-2", "nat-bride", "nat-bride-2", "nat-green", "nat-green-2"],
+    stills: ["chloe-party", "chloe-party-2", "chloe-reveal", "chloe-silver", "chloe-silver-2", "holly-evening", "holly-evening-2", "holly-blue", "holly-blue-2", "holly-pattern", "holly-pattern-2", "holly-office", "holly-office-2", "holly-officegirl", "holly-officegirl-2", "nat-bride", "nat-bride-2", "nat-green", "nat-green-2", "nat-skirt", "nat-skirt-2", "honour-dress", "honour-dress-2"],
     terms: ["tease", "stockings", "set", "heels", "secretary"],
   },
   {
@@ -100,7 +100,7 @@ export const studios: Studio[] = [
     summary: "联盟目录写明：献给不透明长筒袜和连裤袜，2007年4月上线。",
     paragraphs: [
       "透明丝袜让皮肤从网格里透出来；不透明连裤袜把腿收成一块颜色。Only-Opaques 把这个差别做成整站，而不是一套里的偶然服装。",
-      "公开试看册的首帧可以很日常：针织衫、短裙、短靴，加上一条完全不透的黑连裤袜。轻挑不一定要从内衣开始。",
+      "公开试看册不止一套。针织裙、红短裙、过膝靴，各是一套。看得见的服装按那一帧写，标题里有、画面里没有的丝袜不补。",
     ],
     limits: ["会员图库不在这里。只放公开首帧。"],
     facts: [
@@ -110,7 +110,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.only-opaques.com/",
     urlLabel: "打开 Only-Opaques 官方站",
-    stills: ["chloe-opaque", "chloe-opaque-2"],
+    stills: ["chloe-opaque", "chloe-opaque-2", "chloe-opaque-boot", "chloe-opaque-boot-2", "holly-opaque", "holly-opaque-2", "nat-opaque", "nat-opaque-2"],
     terms: ["opaques", "pantyhose", "denier"],
   },
   {
@@ -140,7 +140,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.only-secretaries.com/",
     urlLabel: "打开 Only-Secretaries 官方站",
-    stills: ["holly-blazer", "holly-blazer-2", "chloe-sec", "chloe-sec-2", "nat-sec", "holly-office", "holly-office-2"],
+    stills: ["holly-blazer", "holly-blazer-2", "chloe-sec", "chloe-sec-2", "chloe-sec-pink", "chloe-sec-pink-2", "nat-sec", "nat-sec-pink", "nat-sec-pink-2", "honour-suit", "honour-suit-2", "holly-office", "holly-office-2"],
     terms: ["secretary", "stockings", "downblouse"],
   },
   {
@@ -163,7 +163,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.onlysilkandsatin.com/",
     urlLabel: "打开 OnlySilkAndSatin 官方站",
-    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2"],
+    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2", "nat-silk-sec", "nat-silk-sec-2", "nat-silk-shine", "nat-silk-shine-2", "honour-silk", "honour-silk-2"],
     terms: ["silk", "secretary", "lighting"],
   },
   {
@@ -177,7 +177,7 @@ export const studios: Studio[] = [
       "同一出版传统里更靠近艺术裸体的一站：蕾丝、长筒袜，以及新闻稿所说的着丝袜的裸体。",
     paragraphs: [
       "日期有两份公开记录，本图志并列，不选一个假装唯一。联盟目录写2009年5月上线。2010年2月1日的公司新闻稿则宣布 OTCash 推出 Art-Lingerie，并引负责人 Paul L 的话，称它是 OnlyTease 的自然延伸：他们熟悉丝袜，于是把范围扩到模特穿着丝袜的艺术裸体。",
-      "新闻稿点了若干当时已在行业里工作的名字。那些名字里，没有放进本辑的人物就不出现。这里放的是2026年公开试看册里的一张蕾丝长裙。",
+      "新闻稿点了若干当时已在行业里工作的名字。那些名字里，没有放进本辑的人物就不出现。画面用的是公开试看册：2026年 Chloe Toy 的蕾丝长裙，2025年她的一套粉色内衣，以及 Honour May 的蓝、绿两套蕾丝。",
     ],
     limits: [
       "这是邻接的裸体传统，不是 OnlyTease 那种把衣服留到最后的轻挑。",
@@ -194,7 +194,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.art-lingerie.com/",
     urlLabel: "打开 Art-Lingerie 官方站",
-    stills: ["chloe-art", "chloe-art-2"],
+    stills: ["chloe-art", "chloe-art-2", "chloe-art-pink", "chloe-art-pink-2", "honour-blue", "honour-blue-2", "honour-green", "honour-green-2"],
     terms: ["art-nude", "stockings", "tease"],
   },
   {
@@ -217,7 +217,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.layered-nylons.com/",
     urlLabel: "打开 Layered-Nylons 官方站",
-    stills: ["chloe-layer", "chloe-layer-2", "holly-layer", "holly-layer-2"],
+    stills: ["chloe-layer", "chloe-layer-2", "chloe-layer-short", "chloe-layer-short-2", "holly-layer", "holly-layer-2", "holly-layer-b", "holly-layer-b-2", "nat-layer", "nat-layer-2"],
     terms: ["layered", "pantyhose", "stockings"],
   },
   {
@@ -231,10 +231,10 @@ export const studios: Studio[] = [
       "出版者关于页写明：2016年9月2日上线，现已停止单站订阅，旧作通过 OnlyAllSites 观看。",
     paragraphs: [
       "关于页说，制服和化装在 OnlyTease 的更新里一直受欢迎，秘书已经有了自己的站，于是又为其他服装单开一站。首更被描述成空乘制服、高跟鞋和白色连裤袜。本图志不点出那一套的模特名字。",
-      "同一页还列出啦啦队、学院制服、万圣节、海滩救生和超级英雄等范围。学院制服和啦啦队会把成年人写成学生。那些类别不在本图志里展示。",
-      "关于页在转入存档时写下的规模是：231位模特、906组图、十二万五千张以上的照片和211条视频。这是出版者自己的存档说明，不是本站清点的结果。视频一句只说明我们不播放它们。",
+      "同一页还列出啦啦队、学院制服、万圣节、海滩救生和超级英雄等范围。学院制服和啦啦队会把成年人写成学生。那些类别不在本图志里展示。官方模特页上，百褶罩衫、格子裙和水手领也因此整套不收。",
+      "放进来的是官方站模特页上的档案封面：Chloe Toy、Holly Gibbons、Honour May、Natalia Forrest。日期写在封面旁边。关于页在转入存档时写下的规模是：231位模特、906组图、十二万五千张以上的照片和211条视频。这是出版者自己的存档说明，不是本站清点的结果。视频一句只说明我们不播放它们。",
     ],
-    limits: ["没有放入本辑影像。带校园编码的公开试看不放进画面。"],
+    limits: ["百褶罩衫、格子裙、水手领、啦啦队和学院制服不放进画面。", "官方站每套只公开一张封面，这里不补会员区的其余帧。"],
     facts: [
       { label: "上线", value: "关于页：2016年9月2日" },
       { label: "现状", value: "单站会员停止，存档随 OnlyAllSites" },
@@ -246,31 +246,35 @@ export const studios: Studio[] = [
     ],
     url: "https://www.only-costumes.com/",
     urlLabel: "打开 Only-Costumes 官方站",
-    stills: [],
-    cover: "nat-bride",
-    coverNote: "画面是 OnlyTease 的公开宣传照，用来给这一档一个真实的人。它不是 Only-Costumes 里的服装样本。",
+    stills: ["oc-honour-police", "oc-chloe-cowboy", "oc-chloe-olive", "oc-holly-barre", "oc-honour-peach", "oc-nat-lace"],
     terms: ["school-code", "set"],
   },
   {
     slug: "only-sportswear",
     name: "Only-Sportswear",
-    gloss: "名单里有，简介没有",
+    gloss: "紧身的运动装",
     cluster: "network",
-    years: "见八站名单",
+    years: "2016—存档",
     threads: ["全站"],
     summary:
-      "OnlyAllSites 的八站名单里有这个名字。本次读到的联盟目录没有给它单独的上线月份和服装说明。",
+      "官方站首页写明 Established 2016，现已停止更新，旧作通过 OnlyAllSites 观看。画面是紧身的运动装。",
     paragraphs: [
-      "能核实的只有成员资格：它是那八个站点之一。公开试看索引里，本次没有以这个站名单独列出试看册。没有第二份公开简介，就不补写运动装、泳装或任何具体穿法。",
-      "缺照片不是占位。",
+      "only-sportswear.com 的首页标题、存档说明和图片域名都与 Only-Costumes 同一套出版系统。首页写 Established 2016，没有写到日。不把 Only-Costumes 的 9月2日挪到这里。",
+      "公开试看索引没有单独列出这个站名。放进来的是官方模特页上的档案封面：哑铃、瑜伽垫、紧身裤和健身房的木杠。蝴蝶结芭蕾和封面是裸体的那几套没有收。",
     ],
-    limits: ["不猜测官方域名，因此不放一个未核实的链接。", "不发明服装范围。"],
-    facts: [{ label: "出处", value: "仅见于 OnlyAllSites 的八站名单" }],
-    sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
-    stills: [],
-    cover: "holly-blue",
-    coverNote: "画面是 OnlyTease 的公开宣传照，不是这个站名下的试看册。该站没有单独的公开简介，所以不把这张图说成运动装。",
-    terms: ["fhg"],
+    limits: ["不把封面上看不见的项目写成已经看见。", "官方站每套只公开一张封面。"],
+    facts: [
+      { label: "上线", value: "首页：Established 2016，未写到日" },
+      { label: "现状", value: "首页写明不再更新，存档随 OnlyAllSites" },
+    ],
+    sources: [
+      { label: "官方站", href: "https://www.only-sportswear.com/" },
+      { label: "联盟目录", href: "https://www.oascash.com/our-sites/" },
+    ],
+    url: "https://www.only-sportswear.com/",
+    urlLabel: "打开 Only-Sportswear 官方站",
+    stills: ["os-holly-weights", "os-holly-purple", "os-chloe-yoga", "os-chloe-stretch", "os-nat-park", "os-honour-pole", "os-honour-gym"],
+    terms: ["set", "pantyhose"],
   },
   {
     slug: "kamera",
@@ -297,8 +301,6 @@ export const studios: Studio[] = [
       { label: "Harrison Marks 传记", href: "https://en.wikipedia.org/wiki/Harrison_Marks" },
     ],
     stills: [],
-    cover: "bettie-page",
-    coverNote: "肖像是 Bettie Page 的授权宣传照，用来标出同一年代的海报身体。她不是 Kamera 的模特，也不是 Pamela Green。",
     terms: ["glamour", "pinup"],
   },
   {
@@ -324,8 +326,6 @@ export const studios: Studio[] = [
       { label: "刊物条目", href: "https://en.wikipedia.org/wiki/Penthouse_(magazine)" },
     ],
     stills: [],
-    cover: "bettie-page",
-    coverNote: "这不是《Penthouse》封面。肖像属于 Bettie Page，许可是 CC BY-SA 3.0。她是《花花公子》1955年1月的月份海报女郎。",
     terms: ["glamour", "softcore"],
   },
   {
@@ -348,8 +348,6 @@ export const studios: Studio[] = [
     ],
     sources: [{ label: "刊物条目", href: "https://en.wikipedia.org/wiki/Mayfair_(magazine)" }],
     stills: [],
-    cover: "bettie-page",
-    coverNote: "这不是 Mayfair 的封面。用一张权利人释放的海报肖像，代替抽象色块。",
     terms: ["glamour"],
   },
   {
@@ -377,8 +375,6 @@ export const studios: Studio[] = [
       },
     ],
     stills: [],
-    cover: "holly-evening",
-    coverNote: "画面是 2026 年 OnlyTease 的公开晚装试看，用来给报摊年代之后的身体一个真实参照。它不是 Paul Raymond 画报的内页。",
     terms: ["softcore", "glamour"],
   },
   {

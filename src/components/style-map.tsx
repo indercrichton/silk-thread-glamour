@@ -1,17 +1,23 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { moreSets } from "@/data/more-sets";
 import { studios, threads } from "@/data/studios";
 import { PhotoCard } from "@/components/photo-card";
 import { cn } from "@/lib/utils";
 
+const filters = ["全部", ...threads] as const;
+
 export function StyleMap() {
-  const [thread, setThread] = useState<string>("全站");
+  const [thread, setThread] = useState<string>("全部");
+  const pictured = studios.filter((studio) => studio.stills.length > 0);
+  const unnamed = studios.filter((studio) => studio.stills.length === 0);
 
   return (
     <div>
       <div className="flex gap-2 overflow-x-auto bg-paper/90 px-5 py-4 md:px-10">
-        {threads.map((item) => (
+        {filters.map((item) => (
           <button
             key={item}
             type="button"
@@ -26,30 +32,65 @@ export function StyleMap() {
         ))}
       </div>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3">
-        {studios.map((studio) => {
-          const on = studio.threads.includes(thread);
+        {pictured.map((studio) => {
+          const on = thread === "全部" || studio.threads.includes(thread);
+          const frames = studio.stills.filter((id) => !id.endsWith("-2"));
           return (
-            <div key={studio.slug} className={cn("transition", on ? "opacity-100" : "opacity-40")}>
+            <div key={studio.slug} className="relative">
               <PhotoCard
-                stillId={studio.stills[0] ?? studio.cover ?? "holly-evening"}
+                stillId={frames[0]}
+                frames={frames.slice(0, 4)}
                 href={`/studios/${studio.slug}`}
                 kicker={studio.years}
                 title={studio.name}
                 text={studio.gloss}
               />
+              {on ? null : <span className="pointer-events-none absolute inset-0 bg-ink/55" />}
             </div>
           );
         })}
-        <div className={cn(thread === "秘书" || thread === "全站" ? "opacity-100" : "opacity-40")}>
+        {moreSets.map((set) => {
+          const on = thread === "全部" || (set.threads as readonly string[]).includes(thread);
+          return (
+            <div key={set.stillId} className="relative">
+              <PhotoCard
+                stillId={set.stillId}
+                frames={[...set.frames]}
+                href={set.href}
+                kicker={set.kicker}
+                title={set.title}
+                text={set.text}
+              />
+              {on ? null : <span className="pointer-events-none absolute inset-0 bg-ink/55" />}
+            </div>
+          );
+        })}
+        <div className="relative">
           <PhotoCard
-            stillId="nat-silk"
+            stillId="holly-officegirl"
+            frames={["holly-officegirl", "honour-suit", "nat-silk-sec", "chloe-sec-pink"]}
             href="/downblouse"
             kicker="机位，不是品牌"
             title="下视领口"
-            text="这张是正面的着衣棚拍，用来对照那个从领口上方看下去的角度。不链接偷拍。"
+            text="这几张都是正面的着衣棚拍，用来对照那个从领口上方看下去的角度。不链接偷拍。"
           />
+          {thread === "全部" || thread === "秘书" || thread === "全站" ? null : (
+            <span className="pointer-events-none absolute inset-0 bg-ink/55" />
+          )}
         </div>
       </div>
+      <p className="px-5 py-5 text-sm leading-relaxed text-ink/70 md:px-10">
+        {unnamed.map((studio, index) => (
+          <span key={studio.slug}>
+            {index > 0 ? "、" : null}
+            <Link href={`/studios/${studio.slug}`} className="underline decoration-ink/30">
+              {studio.name}
+            </Link>
+          </span>
+        ))}
+        {" "}
+        有出版记录，没有核到属于它们自己的宣传照，所以不放进照片格子。
+      </p>
     </div>
   );
 }
