@@ -140,7 +140,7 @@ export const terms: Term[] = [
       "Only-Secretaries 2008年3月上线。联盟目录的原话方向很明确：英国和欧洲魅力模特，穿着秘书服装。本图志把它读成职业角色扮演，不读成学生。",
       "公开帧里的办公室有百叶窗、办公椅和假植物。这些道具说明它是一套布景。机位多在正面。正面的着衣照不要改名叫下视领口。",
     ],
-    stills: ["holly-blazer", "holly-blazer-2", "holly-office", "holly-officegirl", "holly-officegirl-2", "chloe-sec", "chloe-sec-pink", "nat-sec", "nat-sec-pink", "honour-suit", "honour-suit-2"],
+    stills: ["holly-blazer", "holly-blazer-2", "holly-office", "holly-officegirl", "osec-holly-knit", "osec-holly-mirror", "chloe-sec", "chloe-sec-pink", "nat-sec", "nat-sec-pink", "honour-suit", "honour-suit-2"],
     studios: ["only-secretaries", "onlytease"],
   },
   {
@@ -178,9 +178,9 @@ export const terms: Term[] = [
     summary: "面对镜头的、为了被钉在墙上而做的形象。笑容、颜色和轮廓先于叙事。",
     paragraphs: [
       "Bettie Page 的授权肖像是这个词的一个清晰例子：齐刘海、红唇、户外的颜色、看着镜头。1955年1月她担任《花花公子》月份海报女郎。",
-      "英国后来的棚拍继承了“被观看的造型”，但换成了室内、套图和订阅。不要把海报女郎写成 OnlyTease 的员工。",
+      "英国后来的棚拍继承了“被观看的造型”，但换成了室内、套图和订阅。下面另外两张是 OnlyTease 和 Only-Secretaries 官方模特页上的封面，人对着镜头，不是 Bettie Page，也不是把她写成这些棚的员工。",
     ],
-    stills: ["bettie-page"],
+    stills: ["bettie-page", "ot-chloe-grey", "osec-holly-knit"],
     studios: ["pinup"],
   },
   {
@@ -240,9 +240,9 @@ export const terms: Term[] = [
     title: "公开试看册",
     en: "Free hosted gallery",
     group: "craft",
-    summary: "出版者放在联盟站上、供宣传使用的少量样张。不是会员区，也不是整套下载。",
+    summary: "出版者放在 oascash.com 联盟索引上的少量样张。那不是片商自己的网站，也不是会员区。",
     paragraphs: [
-      "oascash.com 的试看索引按日期和站点列出这些册子，每册用模特和服装命名。本图志的当代照片都从这里来，并保留水印。",
+      "oascash.com 是出版者的联盟索引，不是 OnlyTease 或其他片商自己的网站。试看册按日期和站点列出，每册用模特和服装命名。从这里取的照片都保留水印，并在图说里标明索引不是片商官网。各站自己的模特页封面另行注明。",
       "试看册是宣传物。把它嵌进一本独立图志，不等于获得了会员图库的权利。官方站的链接留在每张图旁边。",
     ],
     stills: ["chloe-party", "holly-evening", "nat-bride", "honour-dress", "nat-silk-shine", "holly-opaque"],

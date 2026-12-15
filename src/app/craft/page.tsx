@@ -6,16 +6,19 @@ export const metadata: Metadata = { title: "读一套" };
 
 const steps = [
   {
+    still: "osec-holly-knit",
     title: "预约，而不是路过",
-    text: "模特知道日期、地点和这套要拍的衣服。办公室、卧室和镜子都是布景。百叶窗和假植物反复出现，是因为它们属于棚，不属于某个人的真实工位。",
+    text: "模特知道日期、地点和这套要拍的衣服。办公室、卧室和镜子都是布景。这张是 Only-Secretaries 官方模特页上的封面，不是路过的工位。",
   },
   {
+    still: "opq-nat-teal",
     title: "服装是主语",
-    text: "一套通常先决定丝袜、缎面、不透明或秘书。灯为面料服务。金属绿和酒红缎如果没有棚灯，就只是衣服，不是这张照片。",
+    text: "一套通常先决定丝袜、缎面、不透明或秘书。灯为面料服务。青色连裤袜在这张 Only-Opaques 封面上就是句子本身。",
   },
   {
+    still: "ot-chloe-grey",
     title: "顺序构成轻挑",
-    text: "页末三张来自同一套 OnlyTease 试看册：裙子还在、侧身拨开、再往后吊袜带进入画面。轻挑是这个顺序。",
+    text: "灰色短裙还在身上，侧面已经看见吊袜带。轻挑是这个顺序，不是突然换一个人。",
   },
 ];
 
@@ -23,24 +26,31 @@ export default function CraftPage() {
   return (
     <main>
       <Mast
-        stillId="chloe-reveal"
+        stillId="ot-chloe-grey"
         kicker="怎么读"
         title="一套图是一次工作，不是一张捡来的照片。"
-        lede="从预约到公开试看册，中间有服装、灯光和顺序。下面用同一套里的多张宣传照把这个顺序摊开。"
+        lede="三步各用一套不同的官方封面。页末仍是同一套 OnlyTease 试看册里的顺序。"
       />
-      <ol className="grid gap-px bg-ink/10 md:grid-cols-2">
+      <ol className="grid gap-8 px-5 py-10 md:grid-cols-3 md:px-10">
         {steps.map((step, index) => (
-          <li key={step.title} className="bg-paper px-5 py-8 md:px-8">
-            <p className="font-ui text-[11px] tracking-[0.2em] text-gold">0{index + 1}</p>
+          <li key={step.title}>
+            <StillFrame id={step.still} priority={index === 0} />
+            <p className="mt-4 font-ui text-[11px] tracking-[0.2em] text-gold">0{index + 1}</p>
             <h2 className="mt-2 font-serif text-2xl">{step.title}</h2>
             <p className="mt-3 text-sm leading-relaxed text-ink/75">{step.text}</p>
           </li>
         ))}
       </ol>
-      <section className="grid gap-6 px-5 py-10 md:grid-cols-3 md:px-10">
-        <StillFrame id="chloe-party" priority />
-        <StillFrame id="chloe-party-2" />
-        <StillFrame id="chloe-reveal" />
+      <section className="border-t border-ink/10 px-5 py-10 md:px-10">
+        <h2 className="font-serif text-3xl">同一套里的三帧</h2>
+        <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink/70">
+          Chloe Toy 的灰色挂脖短裙。索引在 oascash.com，不是 OnlyTease 自己的网站。水印保留。
+        </p>
+        <div className="mt-6 grid gap-6 md:grid-cols-3">
+          <StillFrame id="chloe-party" />
+          <StillFrame id="chloe-party-2" />
+          <StillFrame id="chloe-reveal" />
+        </div>
       </section>
     </main>
   );

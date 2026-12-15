@@ -56,7 +56,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.onlytease.com/",
     urlLabel: "打开 OnlyTease 官方站",
-    stills: ["chloe-party", "chloe-party-2", "chloe-reveal", "chloe-silver", "chloe-silver-2", "holly-evening", "holly-evening-2", "holly-blue", "holly-blue-2", "holly-pattern", "holly-pattern-2", "holly-office", "holly-office-2", "holly-officegirl", "holly-officegirl-2", "nat-bride", "nat-bride-2", "nat-green", "nat-green-2", "nat-skirt", "nat-skirt-2", "honour-dress", "honour-dress-2"],
+    stills: ["chloe-party", "chloe-party-2", "chloe-reveal", "chloe-silver", "chloe-silver-2", "holly-evening", "holly-evening-2", "holly-blue", "holly-blue-2", "holly-pattern", "holly-pattern-2", "holly-office", "holly-office-2", "holly-officegirl", "holly-officegirl-2", "nat-bride", "nat-bride-2", "nat-green", "nat-green-2", "nat-skirt", "nat-skirt-2", "honour-dress", "honour-dress-2", "ot-chloe-grey"],
     terms: ["tease", "stockings", "set", "heels", "secretary"],
   },
   {
@@ -110,7 +110,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.only-opaques.com/",
     urlLabel: "打开 Only-Opaques 官方站",
-    stills: ["chloe-opaque", "chloe-opaque-2", "chloe-opaque-boot", "chloe-opaque-boot-2", "holly-opaque", "holly-opaque-2", "nat-opaque", "nat-opaque-2"],
+    stills: ["chloe-opaque", "chloe-opaque-2", "chloe-opaque-boot", "chloe-opaque-boot-2", "holly-opaque", "holly-opaque-2", "nat-opaque", "nat-opaque-2", "opq-nat-teal"],
     terms: ["opaques", "pantyhose", "denier"],
   },
   {
@@ -140,7 +140,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.only-secretaries.com/",
     urlLabel: "打开 Only-Secretaries 官方站",
-    stills: ["holly-blazer", "holly-blazer-2", "chloe-sec", "chloe-sec-2", "chloe-sec-pink", "chloe-sec-pink-2", "nat-sec", "nat-sec-pink", "nat-sec-pink-2", "honour-suit", "honour-suit-2", "holly-office", "holly-office-2"],
+    stills: ["holly-blazer", "holly-blazer-2", "chloe-sec", "chloe-sec-2", "chloe-sec-pink", "chloe-sec-pink-2", "nat-sec", "nat-sec-pink", "nat-sec-pink-2", "honour-suit", "honour-suit-2", "holly-office", "holly-office-2", "osec-holly-knit", "osec-holly-mirror"],
     terms: ["secretary", "stockings", "downblouse"],
   },
   {
@@ -163,7 +163,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.onlysilkandsatin.com/",
     urlLabel: "打开 OnlySilkAndSatin 官方站",
-    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2", "nat-silk-sec", "nat-silk-sec-2", "nat-silk-shine", "nat-silk-shine-2", "honour-silk", "honour-silk-2"],
+    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2", "nat-silk-sec", "nat-silk-sec-2", "nat-silk-shine", "nat-silk-shine-2", "honour-silk", "honour-silk-2", "silk-nat-desk", "silk-nat-robe"],
     terms: ["silk", "secretary", "lighting"],
   },
   {
@@ -194,7 +194,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.art-lingerie.com/",
     urlLabel: "打开 Art-Lingerie 官方站",
-    stills: ["chloe-art", "chloe-art-2", "chloe-art-pink", "chloe-art-pink-2", "honour-blue", "honour-blue-2", "honour-green", "honour-green-2"],
+    stills: ["chloe-art", "chloe-art-2", "chloe-art-pink", "chloe-art-pink-2", "honour-blue", "honour-blue-2", "honour-green", "honour-green-2", "art-honour-red"],
     terms: ["art-nude", "stockings", "tease"],
   },
   {
@@ -217,7 +217,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.layered-nylons.com/",
     urlLabel: "打开 Layered-Nylons 官方站",
-    stills: ["chloe-layer", "chloe-layer-2", "chloe-layer-short", "chloe-layer-short-2", "holly-layer", "holly-layer-2", "holly-layer-b", "holly-layer-b-2", "nat-layer", "nat-layer-2"],
+    stills: ["chloe-layer", "chloe-layer-2", "chloe-layer-short", "chloe-layer-short-2", "holly-layer", "holly-layer-2", "holly-layer-b", "holly-layer-b-2", "nat-layer", "nat-layer-2", "lay-chloe-grey"],
     terms: ["layered", "pantyhose", "stockings"],
   },
   {

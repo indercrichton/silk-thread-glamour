@@ -23,7 +23,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年11月",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-chloe-toy-party-dress-heels-suspenders-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-reveal",
@@ -36,7 +36,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年11月",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-chloe-toy-party-dress-heels-suspenders-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-evening",
@@ -49,7 +49,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年6月",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-holly-gibbons-black-evening-dress-sheer-pink-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-blue",
@@ -62,7 +62,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年2月",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-holly-gibbons-long-black-dress-blue-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-office",
@@ -75,7 +75,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年1月",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-holly-gibbons-secretary-tight-skirt-black-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-bride",
@@ -88,7 +88,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年8月",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-natalia-forrest-bride-white-minidress-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-green",
@@ -101,7 +101,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年3月",
     setUrl:
       "https://www.oascash.com/fhg/only-tease-natalia-forrest-green-evening-dress-shiny-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-opaque",
@@ -114,7 +114,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年8月",
     setUrl:
       "https://www.oascash.com/fhg/only-opaques-chloe-toy-patterned-miniskirt-boots-black-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-sec",
@@ -127,7 +127,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年4月",
     setUrl:
       "https://www.oascash.com/fhg/only-secretaries-chloe-toy-grey-minidress-heels-black-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-blazer",
@@ -140,7 +140,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年11月",
     setUrl:
       "https://www.oascash.com/fhg/only-secretaries-holly-gibbons-black-miniskirt-heels-sheer-black-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-silk",
@@ -153,7 +153,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年10月",
     setUrl:
       "https://www.oascash.com/fhg/onlysilkandsatin-chloe-toy-red-miniskirt-heels-sheer-beige-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-silk",
@@ -166,7 +166,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年2月",
     setUrl:
       "https://www.oascash.com/fhg/onlysilkandsatin-natalia-forrest-secretary-shiny-black-skirt-sheer-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-art",
@@ -179,7 +179,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年7月",
     setUrl:
       "https://www.oascash.com/fhg/art-lingerie-chloe-toy-lace-dress-high-heels-patterned-stockings/",
-    credit: "Art-Lingerie 公开试看册，水印保留",
+    credit: "Art-Lingerie 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-layer",
@@ -192,7 +192,7 @@ export const stills: Still[] = [
     taken: "公开目录 2026年9月",
     setUrl:
       "https://www.oascash.com/fhg/layered-nylons-chloe-toy-evening-dress-beige-pantyhose-over-stockings/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-party-2",
@@ -204,7 +204,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年11月",
     setUrl: "https://www.oascash.com/fhg/only-tease-chloe-toy-party-dress-heels-suspenders-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-evening-2",
@@ -216,7 +216,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年6月",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-black-evening-dress-sheer-pink-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-blue-2",
@@ -228,7 +228,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年2月",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-long-black-dress-blue-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-office-2",
@@ -240,7 +240,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年1月",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-secretary-tight-skirt-black-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-bride-2",
@@ -252,7 +252,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年8月",
     setUrl: "https://www.oascash.com/fhg/only-tease-natalia-forrest-bride-white-minidress-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-green-2",
@@ -264,7 +264,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年3月",
     setUrl: "https://www.oascash.com/fhg/only-tease-natalia-forrest-green-evening-dress-shiny-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-opaque-2",
@@ -276,7 +276,7 @@ export const stills: Still[] = [
     studio: "only-opaques",
     taken: "公开目录 2026年8月",
     setUrl: "https://www.oascash.com/fhg/only-opaques-chloe-toy-patterned-miniskirt-boots-black-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-sec-2",
@@ -288,7 +288,7 @@ export const stills: Still[] = [
     studio: "only-secretaries",
     taken: "公开目录 2026年4月",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-chloe-toy-grey-minidress-heels-black-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-blazer-2",
@@ -300,7 +300,7 @@ export const stills: Still[] = [
     studio: "only-secretaries",
     taken: "公开目录 2026年11月",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-holly-gibbons-black-miniskirt-heels-sheer-black-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-sec",
@@ -312,7 +312,7 @@ export const stills: Still[] = [
     studio: "only-secretaries",
     taken: "公开目录 2026年1月",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-natalia-forrest-green-minidress-heels-beige-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-silk-2",
@@ -324,7 +324,7 @@ export const stills: Still[] = [
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年10月",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-chloe-toy-red-miniskirt-heels-sheer-beige-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-silk-2",
@@ -336,7 +336,7 @@ export const stills: Still[] = [
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年2月",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-natalia-forrest-secretary-shiny-black-skirt-sheer-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-art-2",
@@ -348,7 +348,7 @@ export const stills: Still[] = [
     studio: "art-lingerie",
     taken: "公开目录 2026年7月",
     setUrl: "https://www.oascash.com/fhg/art-lingerie-chloe-toy-lace-dress-high-heels-patterned-stockings/",
-    credit: "Art-Lingerie 公开试看册，水印保留",
+    credit: "Art-Lingerie 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-layer-2",
@@ -360,7 +360,7 @@ export const stills: Still[] = [
     studio: "layered-nylons",
     taken: "公开目录 2026年9月",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-chloe-toy-evening-dress-beige-pantyhose-over-stockings/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-layer",
@@ -372,7 +372,7 @@ export const stills: Still[] = [
     studio: "layered-nylons",
     taken: "公开目录 2026年10月",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-holly-gibbons-tight-minidress-pantyhose-over-stockings/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-layer-2",
@@ -384,7 +384,7 @@ export const stills: Still[] = [
     studio: "layered-nylons",
     taken: "公开目录 2026年10月",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-holly-gibbons-tight-minidress-pantyhose-over-stockings/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "bettie-page",
@@ -409,7 +409,7 @@ export const stills: Still[] = [
     studio: "art-lingerie",
     taken: "公开目录 2025年8月",
     setUrl: "https://www.oascash.com/fhg/art-lingerie-honour-may-blue-lace-bra-panties-sheer-stockings/",
-    credit: "Art-Lingerie 公开试看册，水印保留",
+    credit: "Art-Lingerie 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "honour-blue-2",
@@ -421,7 +421,7 @@ export const stills: Still[] = [
     studio: "art-lingerie",
     taken: "公开目录 2025年8月",
     setUrl: "https://www.oascash.com/fhg/art-lingerie-honour-may-blue-lace-bra-panties-sheer-stockings/",
-    credit: "Art-Lingerie 公开试看册，水印保留",
+    credit: "Art-Lingerie 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "honour-green",
@@ -433,7 +433,7 @@ export const stills: Still[] = [
     studio: "art-lingerie",
     taken: "公开目录 2025年3月",
     setUrl: "https://www.oascash.com/fhg/art-lingerie-honour-may-green-lace-bodysuit-black-stockings/",
-    credit: "Art-Lingerie 公开试看册，水印保留",
+    credit: "Art-Lingerie 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "honour-green-2",
@@ -445,7 +445,7 @@ export const stills: Still[] = [
     studio: "art-lingerie",
     taken: "公开目录 2025年3月",
     setUrl: "https://www.oascash.com/fhg/art-lingerie-honour-may-green-lace-bodysuit-black-stockings/",
-    credit: "Art-Lingerie 公开试看册，水印保留",
+    credit: "Art-Lingerie 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-art-pink",
@@ -457,7 +457,7 @@ export const stills: Still[] = [
     studio: "art-lingerie",
     taken: "公开目录 2025年4月",
     setUrl: "https://www.oascash.com/fhg/art-lingerie-chloe-toy-matching-pink-bra-panties-sheer-stockings/",
-    credit: "Art-Lingerie 公开试看册，水印保留",
+    credit: "Art-Lingerie 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-art-pink-2",
@@ -469,7 +469,7 @@ export const stills: Still[] = [
     studio: "art-lingerie",
     taken: "公开目录 2025年4月",
     setUrl: "https://www.oascash.com/fhg/art-lingerie-chloe-toy-matching-pink-bra-panties-sheer-stockings/",
-    credit: "Art-Lingerie 公开试看册，水印保留",
+    credit: "Art-Lingerie 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-opaque-boot",
@@ -481,7 +481,7 @@ export const stills: Still[] = [
     studio: "only-opaques",
     taken: "公开目录 2026年2月",
     setUrl: "https://www.oascash.com/fhg/only-opaques-chloe-toy-leggings-boots-opaque-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-opaque-boot-2",
@@ -493,7 +493,7 @@ export const stills: Still[] = [
     studio: "only-opaques",
     taken: "公开目录 2026年2月",
     setUrl: "https://www.oascash.com/fhg/only-opaques-chloe-toy-leggings-boots-opaque-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-opaque",
@@ -505,7 +505,7 @@ export const stills: Still[] = [
     studio: "only-opaques",
     taken: "公开目录 2024年3月",
     setUrl: "https://www.oascash.com/fhg/only-opaques-holly-gibbons-miniskirt-high-heels-black-opaque-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-opaque-2",
@@ -517,7 +517,7 @@ export const stills: Still[] = [
     studio: "only-opaques",
     taken: "公开目录 2024年3月",
     setUrl: "https://www.oascash.com/fhg/only-opaques-holly-gibbons-miniskirt-high-heels-black-opaque-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-opaque",
@@ -529,7 +529,7 @@ export const stills: Still[] = [
     studio: "only-opaques",
     taken: "公开目录 2025年5月",
     setUrl: "https://www.oascash.com/fhg/only-opaques-natalia-forrest-grey-minidress-high-heels-black-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-opaque-2",
@@ -541,7 +541,7 @@ export const stills: Still[] = [
     studio: "only-opaques",
     taken: "公开目录 2025年5月",
     setUrl: "https://www.oascash.com/fhg/only-opaques-natalia-forrest-grey-minidress-high-heels-black-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "honour-suit",
@@ -553,7 +553,7 @@ export const stills: Still[] = [
     studio: "only-secretaries",
     taken: "公开目录 2023年10月",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-honour-may-pantsuit-heels-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "honour-suit-2",
@@ -565,7 +565,7 @@ export const stills: Still[] = [
     studio: "only-secretaries",
     taken: "公开目录 2023年10月",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-honour-may-pantsuit-heels-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-sec-pink",
@@ -577,7 +577,7 @@ export const stills: Still[] = [
     studio: "only-secretaries",
     taken: "公开目录 2026年5月",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-chloe-toy-pink-miniskirt-sheer-black-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-sec-pink-2",
@@ -589,7 +589,7 @@ export const stills: Still[] = [
     studio: "only-secretaries",
     taken: "公开目录 2026年5月",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-chloe-toy-pink-miniskirt-sheer-black-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-sec-pink",
@@ -601,7 +601,7 @@ export const stills: Still[] = [
     studio: "only-secretaries",
     taken: "公开目录 2026年10月",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-natalia-forrest-pink-miniskirt-high-heels-tan-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-sec-pink-2",
@@ -613,7 +613,7 @@ export const stills: Still[] = [
     studio: "only-secretaries",
     taken: "公开目录 2026年10月",
     setUrl: "https://www.oascash.com/fhg/only-secretaries-natalia-forrest-pink-miniskirt-high-heels-tan-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-silk-sec",
@@ -625,7 +625,7 @@ export const stills: Still[] = [
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年11月",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-natalia-forrest-secretary-miniskirt-heels-black-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-silk-sec-2",
@@ -637,7 +637,7 @@ export const stills: Still[] = [
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年11月",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-natalia-forrest-secretary-miniskirt-heels-black-pantyhose/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-silk-shine",
@@ -649,7 +649,7 @@ export const stills: Still[] = [
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年5月",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-natalia-forrest-shiny-minidress-high-heels-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-silk-shine-2",
@@ -661,7 +661,7 @@ export const stills: Still[] = [
     studio: "onlysilkandsatin",
     taken: "公开目录 2026年5月",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-natalia-forrest-shiny-minidress-high-heels-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "honour-silk",
@@ -673,7 +673,7 @@ export const stills: Still[] = [
     studio: "onlysilkandsatin",
     taken: "公开目录 2025年6月",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-honour-may-tight-blue-miniskirt-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "honour-silk-2",
@@ -685,7 +685,7 @@ export const stills: Still[] = [
     studio: "onlysilkandsatin",
     taken: "公开目录 2025年6月",
     setUrl: "https://www.oascash.com/fhg/onlysilkandsatin-honour-may-tight-blue-miniskirt-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-layer-short",
@@ -697,7 +697,7 @@ export const stills: Still[] = [
     studio: "layered-nylons",
     taken: "公开目录 2026年11月",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-chloe-toy-shorts-heels-shiny-pantyhose-over-stockings/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-layer-short-2",
@@ -709,7 +709,7 @@ export const stills: Still[] = [
     studio: "layered-nylons",
     taken: "公开目录 2026年11月",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-chloe-toy-shorts-heels-shiny-pantyhose-over-stockings/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-layer",
@@ -721,7 +721,7 @@ export const stills: Still[] = [
     studio: "layered-nylons",
     taken: "公开目录 2025年4月",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-natalia-forrest-tight-skirt-stockings-over-pantyhose/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-layer-2",
@@ -733,7 +733,7 @@ export const stills: Still[] = [
     studio: "layered-nylons",
     taken: "公开目录 2025年4月",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-natalia-forrest-tight-skirt-stockings-over-pantyhose/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-layer-b",
@@ -745,7 +745,7 @@ export const stills: Still[] = [
     studio: "layered-nylons",
     taken: "公开目录 2024年1月",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-holly-gibbons-miniskirt-heels-stockings-over-pantyhose/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-layer-b-2",
@@ -757,7 +757,7 @@ export const stills: Still[] = [
     studio: "layered-nylons",
     taken: "公开目录 2024年1月",
     setUrl: "https://www.oascash.com/fhg/layered-nylons-holly-gibbons-miniskirt-heels-stockings-over-pantyhose/",
-    credit: "Layered-Nylons 公开试看册，水印保留",
+    credit: "Layered-Nylons 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-pattern",
@@ -769,7 +769,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年10月",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-patterned-minidress-white-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-pattern-2",
@@ -781,7 +781,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年10月",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-patterned-minidress-white-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-skirt",
@@ -793,7 +793,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年4月",
     setUrl: "https://www.oascash.com/fhg/only-tease-natalia-forrest-short-skirt-heels-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "nat-skirt-2",
@@ -805,7 +805,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2026年4月",
     setUrl: "https://www.oascash.com/fhg/only-tease-natalia-forrest-short-skirt-heels-sheer-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "honour-dress",
@@ -817,7 +817,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2025年6月",
     setUrl: "https://www.oascash.com/fhg/only-tease-honour-may-black-minidress-heels-white-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "honour-dress-2",
@@ -829,7 +829,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2025年6月",
     setUrl: "https://www.oascash.com/fhg/only-tease-honour-may-black-minidress-heels-white-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-silver",
@@ -841,7 +841,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2025年5月",
     setUrl: "https://www.oascash.com/fhg/only-tease-chloe-toy-silver-minidress-suspenders-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "chloe-silver-2",
@@ -853,7 +853,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2025年5月",
     setUrl: "https://www.oascash.com/fhg/only-tease-chloe-toy-silver-minidress-suspenders-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-officegirl",
@@ -865,7 +865,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2025年1月",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-office-girl-miniskirt-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "holly-officegirl-2",
@@ -877,7 +877,7 @@ export const stills: Still[] = [
     studio: "onlytease",
     taken: "公开目录 2025年1月",
     setUrl: "https://www.oascash.com/fhg/only-tease-holly-gibbons-office-girl-miniskirt-stockings/",
-    credit: "OT Publishing 公开试看册，水印保留",
+    credit: "OT Publishing 公开试看册。索引在 oascash.com，不是片商自己的网站。水印保留",
   },
   {
     id: "oc-chloe-olive",
@@ -1034,6 +1034,102 @@ export const stills: Still[] = [
     taken: "官方站 2021年1月27日",
     setUrl: "https://www.only-sportswear.com/models/honour-may/",
     credit: "Only-Sportswear 官方站公开宣传图，tour.only-sportswear.com",
+  },
+  {
+    id: "ot-chloe-grey",
+    src: "/stills/ot-chloe-grey.jpg",
+    alt: "Chloe Toy 穿灰色无袖短裙、黑色吊袜带和黑丝袜，蓝色高跟鞋，站在金框镜子前。OnlyTease 官方模特页 2026年9月7日的封面。",
+    model: "chloe-toy",
+    wardrobe: "灰色无袖短裙、黑色吊袜带、黑丝袜、蓝色高跟鞋",
+    caption: "官方模特页上的封面，不是联盟索引转来的试看。裙子侧面敞开，吊袜带看得见。水印 onlytease.com。",
+    studio: "onlytease",
+    taken: "官方站 2026年9月7日",
+    setUrl: "https://www.onlytease.com/models/chloe-toy/",
+    credit: "OnlyTease 官方模特页公开宣传图，tour.onlytease.com",
+  },
+  {
+    id: "osec-holly-knit",
+    src: "/stills/osec-holly-knit.jpg",
+    alt: "Holly Gibbons 穿灰色罗纹高领短裙、黑连裤袜和黑色短靴，戴黑框眼镜，站在办公桌边。Only-Secretaries 官方模特页 2024年7月27日的封面。",
+    model: "holly-gibbons",
+    wardrobe: "灰色罗纹高领短裙、黑连裤袜、黑色短靴、黑框眼镜",
+    caption: "办公室是布景。衣服穿着，机位在正面。水印 only-secretaries.com。",
+    studio: "only-secretaries",
+    taken: "官方站 2024年7月27日",
+    setUrl: "https://www.only-secretaries.com/models/holly-gibbons/",
+    credit: "Only-Secretaries 官方模特页公开宣传图，tour.only-secretaries.com",
+  },
+  {
+    id: "osec-holly-mirror",
+    src: "/stills/osec-holly-mirror.jpg",
+    alt: "Holly Gibbons 穿白衬衫、棕色短裙、黑连裤袜和黑色高跟鞋，靠在金框镜子上。Only-Secretaries 官方模特页 2024年1月3日的封面。",
+    model: "holly-gibbons",
+    wardrobe: "白衬衫、棕色短裙、黑连裤袜、黑色高跟鞋",
+    caption: "另一套秘书造型。衬衫穿着，机位在侧面，不是从领口往下看。水印 only-secretaries.com。",
+    studio: "only-secretaries",
+    taken: "官方站 2024年1月3日",
+    setUrl: "https://www.only-secretaries.com/models/holly-gibbons/",
+    credit: "Only-Secretaries 官方模特页公开宣传图，tour.only-secretaries.com",
+  },
+  {
+    id: "silk-nat-desk",
+    src: "/stills/silk-nat-desk.jpg",
+    alt: "Natalia Forrest 穿灰色缎面衬衫、黑色短裙、肉色连裤袜和蓝色高跟鞋，一条腿搭在办公桌上。Only Silk and Satin 官方模特页 2026年1月20日的封面。",
+    model: "natalia-forrest",
+    wardrobe: "灰色缎面衬衫、黑色短裙、肉色连裤袜、蓝色高跟鞋",
+    caption: "缎面衬衫吃光。机位在侧面。水印 onlysilkandsatin.com。",
+    studio: "onlysilkandsatin",
+    taken: "官方站 2026年1月20日",
+    setUrl: "https://www.onlysilkandsatin.com/models/natalia-forrest/",
+    credit: "OnlySilkAndSatin 官方模特页公开宣传图，tour.onlysilkandsatin.com",
+  },
+  {
+    id: "silk-nat-robe",
+    src: "/stills/silk-nat-robe.jpg",
+    alt: "Natalia Forrest 穿青色缎面睡袍，黑色蕾丝镶边。Only Silk and Satin 官方模特页 2025年10月24日的封面。",
+    model: "natalia-forrest",
+    wardrobe: "青色缎面睡袍、黑色蕾丝镶边",
+    caption: "这张封面是近景，丝袜没有进画，就不补写。画面里没有印出水印，出处是官方模特页。",
+    studio: "onlysilkandsatin",
+    taken: "官方站 2025年10月24日",
+    setUrl: "https://www.onlysilkandsatin.com/models/natalia-forrest/",
+    credit: "OnlySilkAndSatin 官方模特页公开宣传图，tour.onlysilkandsatin.com",
+  },
+  {
+    id: "opq-nat-teal",
+    src: "/stills/opq-nat-teal.jpg",
+    alt: "Natalia Forrest 穿黑色高领长袖和不透明的青色连裤袜，坐在办公椅上，脚上是黑白格纹高跟鞋。Only-Opaques 官方模特页 2026年2月12日的封面。",
+    model: "natalia-forrest",
+    wardrobe: "黑色高领长袖、不透明青色连裤袜、黑白格纹高跟鞋",
+    caption: "青色连裤袜把腿收成一块颜色。水印 only-opaques.com。",
+    studio: "only-opaques",
+    taken: "官方站 2026年2月12日",
+    setUrl: "https://www.only-opaques.com/models/natalia-forrest/",
+    credit: "Only-Opaques 官方模特页公开宣传图，tour.only-opaques.com",
+  },
+  {
+    id: "lay-chloe-grey",
+    src: "/stills/lay-chloe-grey.jpg",
+    alt: "Chloe Toy 穿灰色长袖短裙、黑连裤袜和黑色短靴，站在办公桌边。Layered-Nylons 官方模特页 2025年12月9日的封面。",
+    model: "chloe-toy",
+    wardrobe: "灰色长袖短裙、黑连裤袜、黑色短靴",
+    caption: "套组若写了叠穿，这一张只看见外层黑连裤袜，第二层不假装已经看见。水印 Layered-Nylons.com。",
+    studio: "layered-nylons",
+    taken: "官方站 2025年12月9日",
+    setUrl: "https://www.layered-nylons.com/models/chloe-toy/",
+    credit: "Layered-Nylons 官方模特页公开宣传图，tour.layered-nylons.com",
+  },
+  {
+    id: "art-honour-red",
+    src: "/stills/art-honour-red.jpg",
+    alt: "Honour May 穿红色蕾丝内衣、黑色蕾丝袜口的黑丝袜和黑色高跟鞋，站在办公桌前。Art-Lingerie 官方模特页 2026年3月10日的封面。",
+    model: "honour-may",
+    wardrobe: "红色蕾丝内衣、黑丝袜、黑色蕾丝袜口、黑色高跟鞋",
+    caption: "袜口是蕾丝边。看不清吊带，就不写成吊带。水印 www.art-lingerie.com。",
+    studio: "art-lingerie",
+    taken: "官方站 2026年3月10日",
+    setUrl: "https://www.art-lingerie.com/models/honour-may/",
+    credit: "Art-Lingerie 官方模特页公开宣传图，tour.art-lingerie.com",
   },
 ];
 
