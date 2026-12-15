@@ -103,7 +103,7 @@ export const terms: Term[] = [
       "吊袜带是结构，不是装饰性的偶然。Chloe Toy 那套 OnlyTease 试看册的后一帧，裙子拉开，吊带才成为画面中央的线条。银色短裙那一套也是同样的顺序：第一帧裙子还在，后面一帧才看见粉色吊带。",
       "Art-Lingerie 的公开帧里，粉色一套把吊带和丝袜同时放进画面；蓝色一套的侧面也能看见吊带。绿色蕾丝那套只看见蕾丝袜口，就不把袜口说成吊带。",
     ],
-    stills: ["chloe-reveal", "chloe-silver", "chloe-silver-2", "chloe-art-pink", "honour-blue-2", "oc-nat-lace", "oc-honour-police"],
+    stills: ["chloe-reveal", "chloe-silver", "chloe-silver-2", "art-honour-garter", "art-honour-blue", "opq-nat-check", "honour-blue-2"],
     studios: ["onlytease", "art-lingerie"],
   },
   {

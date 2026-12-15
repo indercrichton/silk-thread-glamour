@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Image from "next/image";
+import { ShortPreview } from "@/components/short-preview";
 import { StillFrame } from "@/components/still-frame";
+import { previewForStudio } from "@/data/previews";
 import { getStill } from "@/data/stills";
 import { getStudio, studios } from "@/data/studios";
 import { getTerm } from "@/data/terms";
@@ -29,6 +31,7 @@ export default async function StudioPage({
   const { slug } = await params;
   const studio = getStudio(slug);
   if (!studio) notFound();
+  const preview = previewForStudio(slug);
 
   return (
     <main>
@@ -62,6 +65,12 @@ export default async function StudioPage({
             </figure>
           ) : null}
         </header>
+
+        {preview ? (
+          <section className="border-t border-ink/15 px-5 py-8 md:px-10">
+            <ShortPreview {...preview} />
+          </section>
+        ) : null}
 
         <div className="grid gap-10 border-t border-ink/15 px-5 py-10 md:grid-cols-[1.2fr_0.8fr] md:px-10">
           <div className="prose-ledger text-base leading-8">
