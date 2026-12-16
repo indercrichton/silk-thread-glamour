@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Image from "next/image";
+import { OfficialEmbedPlayer } from "@/components/official-embed";
 import { ShortPreview } from "@/components/short-preview";
 import { StillFrame } from "@/components/still-frame";
+import { embedsForStudio } from "@/data/official-embeds";
 import { previewForStudio } from "@/data/previews";
 import { getStill } from "@/data/stills";
 import { getStudio, studios } from "@/data/studios";
@@ -32,6 +34,7 @@ export default async function StudioPage({
   const studio = getStudio(slug);
   if (!studio) notFound();
   const preview = previewForStudio(slug);
+  const embeds = embedsForStudio(slug);
 
   return (
     <main>
@@ -67,8 +70,22 @@ export default async function StudioPage({
         </header>
 
         {preview ? (
-          <section className="border-t border-ink/15 px-5 py-8 md:px-10">
+          <section className="border-t border-ink/15 py-8 md:px-10">
             <ShortPreview {...preview} />
+          </section>
+        ) : null}
+
+        {embeds.length > 0 ? (
+          <section className="space-y-6 border-t border-ink/15 px-5 py-8 md:px-10">
+            <div>
+              <h2 className="font-serif text-3xl">官方频道的公开整段</h2>
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink/70">
+                只放片商自己的频道，用平台的官方嵌入。不自动播放，不下载文件。嵌入核对失败或下架之后，这里改成说明，不留一个空播放器。
+              </p>
+            </div>
+            {embeds.map((item) => (
+              <OfficialEmbedPlayer key={item.id} item={item} />
+            ))}
           </section>
         ) : null}
 

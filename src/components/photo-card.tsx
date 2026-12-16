@@ -25,29 +25,25 @@ export function PhotoCard({
   return (
     <Link
       href={href}
-      className={cn(
-        "group block overflow-hidden bg-ink text-paper md:relative md:min-h-80",
-        className,
-      )}
+      className={cn("group flex h-full flex-col overflow-hidden bg-ink text-paper", className)}
     >
-      <span className="relative block aspect-[3/4] w-full md:absolute md:inset-0 md:aspect-auto">
+      <span className="relative block aspect-[3/4] w-full">
         <Image
           src={still.src}
           alt={still.alt}
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
-          className="object-cover object-[center_12%] transition duration-700 group-hover:scale-[1.03] md:object-center"
+          className="object-cover object-[center_18%] transition duration-700 group-hover:scale-[1.03]"
         />
       </span>
-      <span className="pointer-events-none absolute inset-x-0 bottom-0 hidden h-2/5 bg-gradient-to-t from-ink/80 to-transparent md:block" />
-      <span className="flex flex-col gap-2 bg-ink px-4 py-4 md:absolute md:inset-0 md:justify-end md:bg-transparent md:p-5">
+      <span className="flex flex-1 flex-col gap-2 bg-ink px-4 py-4">
         {extras.length > 0 ? (
-          <span className="flex gap-2 md:mb-1 md:gap-1.5">
+          <span className="flex gap-2">
             {extras.map((id) => {
               const frame = getStill(id);
               return (
-                <span key={id} className="relative h-20 w-14 overflow-hidden border border-paper/50 md:h-16 md:w-12">
-                  <Image src={frame.src} alt="" fill sizes="64px" className="object-cover" />
+                <span key={id} className="relative h-16 w-12 overflow-hidden border border-paper/40">
+                  <Image src={frame.src} alt="" fill sizes="48px" className="object-cover" />
                 </span>
               );
             })}

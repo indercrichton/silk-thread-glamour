@@ -12,7 +12,7 @@ export const previews: Preview[] = [
   {
     studio: "art-lingerie",
     src: "/previews/art-lingerie-tour.mp4",
-    poster: "/stills/art-honour-garter.jpg",
+    poster: "/previews/art-lingerie-poster.jpg",
     title: "Art-Lingerie 首页短预告",
     caption: "片商官网首页上的一段，大约一分十七秒。蕾丝、吊袜带和丝袜。不自动播放。",
     sourceUrl: "https://www.art-lingerie.com/",
@@ -21,7 +21,7 @@ export const previews: Preview[] = [
   {
     studio: "onlysilkandsatin",
     src: "/previews/silk-tour.mp4",
-    poster: "/stills/nat-silk-shine.jpg",
+    poster: "/previews/silk-poster.jpg",
     title: "OnlySilkAndSatin 首页短预告",
     caption: "片商官网首页上的一段，大约五十八秒。缎面和丝袜。不自动播放。",
     sourceUrl: "https://www.onlysilkandsatin.com/",
@@ -30,7 +30,7 @@ export const previews: Preview[] = [
   {
     studio: "only-secretaries",
     src: "/previews/secretaries-tour.mp4",
-    poster: "/stills/osec-holly-mirror.jpg",
+    poster: "/previews/secretaries-poster.jpg",
     title: "Only-Secretaries 首页短预告",
     caption: "片商官网首页上的一段，大约四十九秒。办公室布景、衬衫和丝袜。不自动播放。",
     sourceUrl: "https://www.only-secretaries.com/",
@@ -39,7 +39,7 @@ export const previews: Preview[] = [
   {
     studio: "only-opaques",
     src: "/previews/opaques-tour.mp4",
-    poster: "/stills/opq-nat-teal.jpg",
+    poster: "/previews/opaques-poster.jpg",
     title: "Only-Opaques 首页短预告",
     caption: "片商官网首页上的一段，大约一分九秒。不透明的颜色是主语。不自动播放。",
     sourceUrl: "https://www.only-opaques.com/",

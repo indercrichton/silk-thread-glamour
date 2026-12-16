@@ -17,12 +17,12 @@ const rows = [
   {
     title: "秘书与缎面",
     text: "办公室是布景。衬衫扣着。缎面吃光。",
-    ids: ["honour-suit", "holly-officegirl", "chloe-sec-pink", "nat-sec-pink", "honour-silk", "nat-silk-shine"],
+    ids: ["sec-honour-argyle", "holly-officegirl", "silk-chloe-lime", "silk-honour-green", "silk-holly-blue", "nat-silk-shine"],
   },
   {
     title: "蕾丝、吊带与叠穿",
     text: "艺术裸体站的蕾丝，和叠穿站里看得见的那一层。看不清的第二层不写进图说。",
-    ids: ["honour-blue", "honour-green", "chloe-art-pink", "chloe-layer-short", "nat-layer", "holly-layer-b"],
+    ids: ["art-chloe-floral", "art-holly-garter", "lay-holly-garter", "lay-honour-white", "lay-nat-stair", "lay-honour-desk"],
   },
   {
     title: "服装与运动",

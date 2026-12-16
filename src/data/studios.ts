@@ -75,15 +75,18 @@ export const studios: Studio[] = [
     ],
     limits: [
       "通票不是本图志可以代开的入口。官方站自己办理订阅。",
-      "不播放视频，尽管出版者的目录里写着有视频。",
+      "官网首页的公开短片里有白色过膝袜，整段不放。标着 Video 的更新要进加入页，会员区里的完整套组不转载。",
+      "页脚指向的 YouTube 频道能对上，但抽看的公开片在官方嵌入里被标成年龄限制，点了也不播放，所以不放进页面。",
     ],
     facts: [
       { label: "角色", value: "八站通行证，不是单独的美学" },
       { label: "名单出处", value: "oascash.com/our-sites" },
+      { label: "公开频道", value: "官网页脚指向 youtube.com/onlyallsites" },
     ],
     sources: [
       { label: "联盟目录", href: "https://www.oascash.com/our-sites/" },
       { label: "公开试看索引", href: "https://www.oascash.com/free-hosted-galleries/" },
+      { label: "官方 YouTube 频道", href: "https://www.youtube.com/onlyallsites" },
     ],
     url: "https://www.onlyallsites.com/",
     urlLabel: "打开 OnlyAllSites 官方站",
@@ -110,7 +113,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.only-opaques.com/",
     urlLabel: "打开 Only-Opaques 官方站",
-    stills: ["chloe-opaque", "chloe-opaque-2", "chloe-opaque-boot", "chloe-opaque-boot-2", "holly-opaque", "holly-opaque-2", "nat-opaque", "nat-opaque-2", "opq-nat-teal", "opq-nat-check"],
+    stills: ["chloe-opaque", "chloe-opaque-2", "chloe-opaque-boot", "chloe-opaque-boot-2", "holly-opaque", "holly-opaque-2", "nat-opaque", "nat-opaque-2", "opq-nat-teal", "opq-nat-check", "opq-chloe-holdup", "opq-holly-gloss"],
     terms: ["opaques", "pantyhose", "denier"],
   },
   {
@@ -140,7 +143,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.only-secretaries.com/",
     urlLabel: "打开 Only-Secretaries 官方站",
-    stills: ["holly-blazer", "holly-blazer-2", "chloe-sec", "chloe-sec-2", "chloe-sec-pink", "chloe-sec-pink-2", "nat-sec", "nat-sec-pink", "nat-sec-pink-2", "honour-suit", "honour-suit-2", "holly-office", "holly-office-2", "osec-holly-knit", "osec-holly-mirror", "osec-holly-camel"],
+    stills: ["holly-blazer", "holly-blazer-2", "chloe-sec", "chloe-sec-2", "chloe-sec-pink", "chloe-sec-pink-2", "nat-sec", "nat-sec-pink", "nat-sec-pink-2", "honour-suit", "honour-suit-2", "holly-office", "holly-office-2", "osec-holly-knit", "osec-holly-mirror", "osec-holly-camel", "sec-honour-argyle"],
     terms: ["secretary", "stockings", "downblouse"],
   },
   {
@@ -163,7 +166,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.onlysilkandsatin.com/",
     urlLabel: "打开 OnlySilkAndSatin 官方站",
-    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2", "nat-silk-sec", "nat-silk-sec-2", "nat-silk-shine", "nat-silk-shine-2", "honour-silk", "honour-silk-2", "silk-nat-desk", "silk-nat-robe", "silk-nat-silver"],
+    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2", "nat-silk-sec", "nat-silk-sec-2", "nat-silk-shine", "nat-silk-shine-2", "honour-silk", "honour-silk-2", "silk-nat-desk", "silk-nat-robe", "silk-nat-silver", "silk-chloe-lime", "silk-holly-blue", "silk-holly-plum", "silk-honour-plum", "silk-honour-green"],
     terms: ["silk", "secretary", "lighting"],
   },
   {
@@ -194,7 +197,7 @@ export const studios: Studio[] = [
     ],
     url: "https://www.art-lingerie.com/",
     urlLabel: "打开 Art-Lingerie 官方站",
-    stills: ["chloe-art", "chloe-art-2", "chloe-art-pink", "chloe-art-pink-2", "honour-blue", "honour-blue-2", "honour-green", "honour-green-2", "art-honour-red", "art-honour-garter", "art-honour-blue"],
+    stills: ["chloe-art", "chloe-art-2", "chloe-art-pink", "chloe-art-pink-2", "honour-blue", "honour-blue-2", "honour-green", "honour-green-2", "art-honour-red", "art-honour-garter", "art-honour-blue", "art-chloe-floral", "art-holly-garter"],
     terms: ["art-nude", "stockings", "tease"],
   },
   {
@@ -209,7 +212,10 @@ export const studios: Studio[] = [
       "叠穿是一种具体的穿法：连裤袜压在长筒袜外面，或长筒袜压在连裤袜外面，两层光泽叠出格子和接缝。它不是更暴露，而是更讲究层次。",
       "它和 OnlyAllSites 的八站名单不在同一句里，但和那些站点一起列在 OT 联盟目录上。公开试看册使用自己的水印。首帧如果看不清两层，档案就只描述看得见的裙和光泽。",
     ],
-    limits: ["不采用把该站写成2002年剧集的数据库条目。上线月份以出版者联盟页为准。"],
+    limits: [
+      "不采用把该站写成2002年剧集的数据库条目。上线月份以出版者联盟页为准。",
+      "官网首页短片里有几位没有核到年龄的人，整段不放。标着 Video 的更新要进加入页。",
+    ],
     facts: [
       { label: "上线", value: "联盟目录：2011年9月" },
       { label: "命题", value: "叠穿的连裤袜与长筒袜" },
@@ -217,7 +223,7 @@ export const studios: Studio[] = [
     sources: [{ label: "联盟目录", href: "https://www.oascash.com/our-sites/" }],
     url: "https://www.layered-nylons.com/",
     urlLabel: "打开 Layered-Nylons 官方站",
-    stills: ["chloe-layer", "chloe-layer-2", "chloe-layer-short", "chloe-layer-short-2", "holly-layer", "holly-layer-2", "holly-layer-b", "holly-layer-b-2", "nat-layer", "nat-layer-2", "lay-chloe-grey"],
+    stills: ["chloe-layer", "chloe-layer-2", "chloe-layer-short", "chloe-layer-short-2", "holly-layer", "holly-layer-2", "holly-layer-b", "holly-layer-b-2", "nat-layer", "nat-layer-2", "lay-chloe-grey", "lay-holly-garter", "lay-honour-desk", "lay-honour-white", "lay-nat-stair"],
     terms: ["layered", "pantyhose", "stockings"],
   },
   {

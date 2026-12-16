@@ -57,7 +57,7 @@ export const lineage: LineageEvent[] = [
     title: "一个网络按面料拆开",
     text: "Only-Opaques 在2007年4月，Only-Secretaries 在2008年3月，OnlySilkAndSatin 在2009年2月。同一种棚拍被拆成不透明、秘书、丝与缎。",
     href: "/map",
-    stills: ["opq-nat-teal", "osec-holly-camel", "nat-silk-shine"],
+    stills: ["opq-holly-gloss", "sec-honour-argyle", "silk-honour-green"],
   },
   {
     year: "2009 / 2010",
@@ -65,7 +65,7 @@ export const lineage: LineageEvent[] = [
     text: "联盟页写2009年5月。2010年2月的新闻稿宣布它作为 OnlyTease 的延伸上线，方向是着丝袜的艺术裸体。两份记录都留下。",
     href: "/studios/art-lingerie",
     studio: "art-lingerie",
-    stills: ["art-honour-garter", "art-honour-blue", "honour-blue"],
+    stills: ["art-chloe-floral", "art-holly-garter", "art-honour-garter"],
   },
   {
     year: "2011年9月",
@@ -73,7 +73,7 @@ export const lineage: LineageEvent[] = [
     text: "Layered-Nylons 在联盟目录里的上线月份是2011年9月。命题是连裤袜和长筒袜叠在一起。",
     href: "/studios/layered-nylons",
     studio: "layered-nylons",
-    stills: ["chloe-layer", "holly-layer", "nat-layer"],
+    stills: ["lay-holly-garter", "lay-honour-desk", "lay-nat-stair"],
   },
   {
     year: "2016年9月2日",

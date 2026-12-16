@@ -78,7 +78,7 @@ export const terms: Term[] = [
       "丹数越高，尼龙越厚。不透明不是拍糊了，而是选了一双不让皮肤透出来的袜子。2007年4月上线的 Only-Opaques，在联盟目录里就用这个词做站名。",
       "公开首帧可以是针织衫和短靴配一条黑连裤袜。日常着装加上一块纯色的腿，已经是完整的轻挑。",
     ],
-    stills: ["chloe-opaque", "chloe-opaque-2", "chloe-opaque-boot", "holly-opaque", "holly-opaque-2", "nat-opaque", "nat-opaque-2"],
+    stills: ["chloe-opaque", "chloe-opaque-2", "chloe-opaque-boot", "holly-opaque", "holly-opaque-2", "nat-opaque", "nat-opaque-2", "opq-chloe-holdup", "opq-holly-gloss"],
     studios: ["only-opaques"],
   },
   {
@@ -103,7 +103,7 @@ export const terms: Term[] = [
       "吊袜带是结构，不是装饰性的偶然。Chloe Toy 那套 OnlyTease 试看册的后一帧，裙子拉开，吊带才成为画面中央的线条。银色短裙那一套也是同样的顺序：第一帧裙子还在，后面一帧才看见粉色吊带。",
       "Art-Lingerie 的公开帧里，粉色一套把吊带和丝袜同时放进画面；蓝色一套的侧面也能看见吊带。绿色蕾丝那套只看见蕾丝袜口，就不把袜口说成吊带。",
     ],
-    stills: ["chloe-reveal", "chloe-silver", "chloe-silver-2", "art-honour-garter", "art-honour-blue", "opq-nat-check", "honour-blue-2"],
+    stills: ["chloe-reveal", "chloe-silver", "chloe-silver-2", "art-honour-garter", "art-honour-blue", "opq-nat-check", "honour-blue-2", "art-chloe-floral", "art-holly-garter", "lay-holly-garter", "lay-honour-white"],
     studios: ["onlytease", "art-lingerie"],
   },
   {
@@ -115,7 +115,7 @@ export const terms: Term[] = [
     paragraphs: [
       "缎面吃光，所以棚灯要先想好。酒红吊带、黑色亮面短裙，都是面料在工作。套组标题如果还写了丝袜，而首帧没有，就分开说。",
     ],
-    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2", "nat-silk-shine", "nat-silk-shine-2", "nat-silk-sec", "honour-silk", "honour-silk-2"],
+    stills: ["chloe-silk", "chloe-silk-2", "nat-silk", "nat-silk-2", "nat-silk-shine", "nat-silk-shine-2", "nat-silk-sec", "honour-silk", "honour-silk-2", "silk-chloe-lime", "silk-holly-blue", "silk-holly-plum", "silk-honour-plum", "silk-honour-green"],
     studios: ["onlysilkandsatin"],
   },
   {
@@ -140,7 +140,7 @@ export const terms: Term[] = [
       "Only-Secretaries 2008年3月上线。联盟目录的原话方向很明确：英国和欧洲魅力模特，穿着秘书服装。本图志把它读成职业角色扮演，不读成学生。",
       "公开帧里的办公室有百叶窗、办公椅和假植物。这些道具说明它是一套布景。机位多在正面。正面的着衣照不要改名叫下视领口。",
     ],
-    stills: ["holly-blazer", "holly-blazer-2", "holly-office", "holly-officegirl", "osec-holly-knit", "osec-holly-mirror", "chloe-sec", "chloe-sec-pink", "nat-sec", "nat-sec-pink", "honour-suit", "honour-suit-2"],
+    stills: ["holly-blazer", "holly-blazer-2", "holly-office", "holly-officegirl", "osec-holly-knit", "osec-holly-mirror", "chloe-sec", "chloe-sec-pink", "nat-sec", "nat-sec-pink", "honour-suit", "honour-suit-2", "sec-honour-argyle"],
     studios: ["only-secretaries", "onlytease"],
   },
   {
@@ -153,7 +153,7 @@ export const terms: Term[] = [
       "Layered-Nylons 的联盟目录把上线时间放在2011年9月，命题就是这种叠法。它可以是连裤袜在外，也可以是长筒袜在外。",
       "如果一张首帧主要看见裙子和外层光泽，就只写看得见的。叠层是套组的标题，不是每张图都自动展示完毕。",
     ],
-    stills: ["chloe-layer", "chloe-layer-2", "chloe-layer-short", "chloe-layer-short-2", "holly-layer", "holly-layer-2", "holly-layer-b", "holly-layer-b-2", "nat-layer", "nat-layer-2"],
+    stills: ["chloe-layer", "chloe-layer-2", "chloe-layer-short", "chloe-layer-short-2", "holly-layer", "holly-layer-2", "holly-layer-b", "holly-layer-b-2", "nat-layer", "nat-layer-2", "lay-holly-garter", "lay-honour-desk", "lay-honour-white", "lay-nat-stair"],
     studios: ["layered-nylons"],
   },
   {

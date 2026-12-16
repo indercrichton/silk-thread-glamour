@@ -20,7 +20,9 @@ export function ShortPreview({
         preload="none"
         playsInline
         poster={poster}
-        className="aspect-video w-full bg-ink"
+        width={1920}
+        height={1080}
+        className="aspect-video h-auto w-full bg-ink object-cover"
       >
         <source src={src} type="video/mp4" />
       </video>
