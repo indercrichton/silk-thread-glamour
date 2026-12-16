@@ -1,25 +1,29 @@
 import { officialEmbeds } from "@/data/official-embeds";
 
+const officialIframe = [
+  /^https:\/\/www\.pornhub\.com\/embed\/[a-z0-9]+$/i,
+  /^https:\/\/www\.xvideos\.com\/embedframe\/[a-z0-9]+$/i,
+  /^https:\/\/spankbang\.com\/[a-z0-9]+\/embed\/?$/i,
+];
+
 export async function GET(request: Request) {
   const id = new URL(request.url).searchParams.get("id") ?? "";
   const item = officialEmbeds.find((entry) => entry.id === id);
-  if (!item || !item.rights_basis.trim()) {
+  if (!item || item.content_type !== "adult_scene" || !item.rights_basis.trim()) {
     return Response.json({ ok: false, reason: "rights" });
   }
-  if (!item.embedUrl.startsWith("https://www.youtube.com/embed/")) {
+  if (!item.performers.female.trim() || !item.performers.male.trim()) {
+    return Response.json({ ok: false, reason: "performers" });
+  }
+  if (item.age_gate_type === "login_required" || item.age_gate_type === "id_verification") {
+    return Response.json({ ok: false, reason: item.age_gate_type });
+  }
+  if (!officialIframe.some((pattern) => pattern.test(item.embedUrl))) {
     return Response.json({ ok: false, reason: "embed" });
   }
-  try {
-    const endpoint = `https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(item.watchUrl)}`;
-    const res = await fetch(endpoint, { cache: "no-store" });
-    if (!res.ok) return Response.json({ ok: false, reason: "removed" });
-    const data = (await res.json()) as { author_name?: string; author_url?: string; title?: string };
-    const author = `${data.author_name ?? ""} ${data.author_url ?? ""}`;
-    if (!/onlyallsites/i.test(author)) {
-      return Response.json({ ok: false, reason: "channel" });
-    }
-    return Response.json({ ok: true, title: data.title ?? item.title, author: data.author_name ?? "" });
-  } catch {
-    return Response.json({ ok: false, reason: "removed" });
-  }
+  return Response.json({
+    ok: true,
+    title: item.title,
+    age_gate_type: item.age_gate_type,
+  });
 }

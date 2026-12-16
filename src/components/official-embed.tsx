@@ -9,6 +9,7 @@ const storageKey = (id: string) => `silk-thread-takedown:${id}`;
 
 export function OfficialEmbedPlayer({ item }: { item: OfficialEmbed }) {
   const [phase, setPhase] = useState<Phase>("checking");
+  const [started, setStarted] = useState(false);
 
   useEffect(() => {
     if (window.localStorage.getItem(storageKey(item.id)) === "1") {
@@ -37,7 +38,7 @@ export function OfficialEmbedPlayer({ item }: { item: OfficialEmbed }) {
 
   return (
     <figure className="border border-ink/15 bg-paper">
-      {phase === "ready" ? (
+      {phase === "ready" && started ? (
         <iframe
           src={item.embedUrl}
           title={item.title}
@@ -46,6 +47,18 @@ export function OfficialEmbedPlayer({ item }: { item: OfficialEmbed }) {
           allowFullScreen
           referrerPolicy="strict-origin-when-cross-origin"
         />
+      ) : phase === "ready" ? (
+        <button
+          type="button"
+          onClick={() => setStarted(true)}
+          className="flex aspect-video w-full flex-col items-start justify-end bg-ink px-5 py-6 text-left text-paper"
+        >
+          <span className="font-ui text-[11px] tracking-[0.22em] text-blush uppercase">播放</span>
+          <span className="mt-2 font-serif text-2xl">点一下再打开官方播放器</span>
+          <span className="mt-2 max-w-xl text-sm leading-relaxed text-paper/80">
+            播放器里如果出现平台自己的年龄确认，由你点。页面不会替你点，也不会另加一道年龄门。
+          </span>
+        </button>
       ) : (
         <div className="flex aspect-video w-full flex-col justify-end bg-ink px-5 py-6 text-paper">
           <p className="font-ui text-[11px] tracking-[0.22em] text-blush uppercase">
@@ -66,6 +79,11 @@ export function OfficialEmbedPlayer({ item }: { item: OfficialEmbed }) {
       <figcaption className="space-y-2 px-4 py-4">
         <p className="font-ui text-[11px] tracking-[0.22em] text-blush uppercase">官方嵌入 · {item.duration}</p>
         {phase === "down" ? null : <p className="font-serif text-2xl">{item.title}</p>}
+        {phase === "down" ? null : (
+          <p className="text-sm leading-relaxed text-ink/80">
+            {item.performers.female} 与 {item.performers.male}
+          </p>
+        )}
         <p className="text-sm leading-relaxed text-ink/80">{item.caption}</p>
         <p className="text-sm leading-relaxed text-ink/70">
           来源：{item.channelName}。{item.corroboration}

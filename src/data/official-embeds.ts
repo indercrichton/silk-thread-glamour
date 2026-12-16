@@ -1,8 +1,11 @@
+export type AgeGateType = "none" | "click_confirm" | "login_required" | "id_verification";
+
 export type OfficialEmbed = {
   id: string;
   title: string;
   studio: string;
-  model: string;
+  content_type: "adult_scene";
+  performers: { female: string; male: string };
   channelName: string;
   channelUrl: string;
   watchUrl: string;
@@ -12,14 +15,44 @@ export type OfficialEmbed = {
   rights_basis: string;
   caption: string;
   duration: string;
+  durationSeconds: number;
+  age_gate_type: AgeGateType;
+  verifiedOn: string;
 };
 
+const bannedTitle = /q\s*&?\s*a|interview|behind the scenes|trailer|teaser|\bclips?\b|\blive\b|recap|podcast/i;
+const youthfulTitle = /school|teen|cheer|babysit|lolita|underage|preteen/i;
+
+const officialIframe = [
+  /^https:\/\/www\.pornhub\.com\/embed\/[a-z0-9]+$/i,
+  /^https:\/\/www\.xvideos\.com\/embedframe\/[a-z0-9]+$/i,
+  /^https:\/\/spankbang\.com\/[a-z0-9]+\/embed\/?$/i,
+];
+
 export function storeOfficialEmbed(item: OfficialEmbed, into: OfficialEmbed[]) {
+  if (item.content_type !== "adult_scene") {
+    throw new Error("content_type must be adult_scene");
+  }
+  if (!item.performers?.female?.trim() || !item.performers?.male?.trim()) {
+    throw new Error("performers must name the woman and the man");
+  }
+  if (bannedTitle.test(item.title) || youthfulTitle.test(item.title)) {
+    throw new Error("title is not a complete adult scene");
+  }
   if (!item.rights_basis || !item.rights_basis.trim()) {
     throw new Error("rights_basis is required");
   }
-  if (!item.embedUrl.startsWith("https://www.youtube.com/embed/")) {
-    throw new Error("embed is not the official iframe");
+  if (!Number.isFinite(item.durationSeconds) || item.durationSeconds < 600) {
+    throw new Error("scene is shorter than 10 minutes");
+  }
+  if (item.age_gate_type === "login_required" || item.age_gate_type === "id_verification") {
+    throw new Error(`age gate blocks this batch: ${item.age_gate_type}`);
+  }
+  if (!officialIframe.some((pattern) => pattern.test(item.embedUrl))) {
+    throw new Error("embed is not an official iframe");
+  }
+  if (/\.mp4|\.mov|\.m3u8/i.test(item.embedUrl)) {
+    throw new Error("direct media link");
   }
   into.push(item);
   return into;
@@ -34,26 +67,89 @@ export type RejectedEmbed = {
 
 const channel = "https://www.youtube.com/@Onlyallsites";
 
-export const officialEmbeds: OfficialEmbed[] = [];
+export const officialEmbeds: OfficialEmbed[] = [
+  {
+    id: "brazzers-jessica-sodi-scott-nails",
+    title: "Naughty Jessica Sodi Waits Until Her Controlling Hubby Leaves Then Rewards The Repairman",
+    studio: "Brazzers",
+    content_type: "adult_scene",
+    performers: { female: "Jessica Sodi", male: "Scott Nails" },
+    channelName: "Brazzers",
+    channelUrl: "https://www.xvideos.com/brazzers",
+    watchUrl:
+      "https://www.xvideos.com/video.olvtttv68f5/brazzers_-_naughty_jessica_sodi_waits_until_her_controlling_hubby_leaves_then_rewards_the_repairman",
+    embedUrl: "https://www.xvideos.com/embedframe/olvtttv68f5",
+    corroboration:
+      "XVideos 官方频道排行里的 Brazzers 频道。频道页有名为 brazzers.com official gallery 的相册。这条片列在该频道下。",
+    rights_basis:
+      "上传者是 XVideos 上的 Brazzers 官方频道 https://www.xvideos.com/brazzers ，频道相册写明 brazzers.com。播放用 XVideos 官方嵌入 embedframe/olvtttv68f5，不下载文件。Jessica Sodi 生于 1998-03-06（Wikidata Q125166719），Scott Nails 生于 1982-04-29（IMDb nm1256007）。核对日期 2026-12-16。",
+    caption: "Brazzers 官方频道上的完整一场。时长 10:41。不自动播放。",
+    duration: "10:41",
+    durationSeconds: 641,
+    age_gate_type: "none",
+    verifiedOn: "2026-12-16",
+  },
+  {
+    id: "naughty-briana-moon-ryan-mclane",
+    title: "Thick Briana Moon fucks the neighbor's stiff cock",
+    studio: "Naughty America",
+    content_type: "adult_scene",
+    performers: { female: "Briana Moon", male: "Ryan McLane" },
+    channelName: "Naughty America",
+    channelUrl: "https://www.xvideos.com/naughty-america",
+    watchUrl: "https://www.xvideos.com/video.olhdpdt1a02/thick_briana_moon_fucks_the_neighbor_s_stiff_cock",
+    embedUrl: "https://www.xvideos.com/embedframe/olhdpdt1a02",
+    corroboration:
+      "XVideos 官方频道排行里的 Naughty America 频道。频道页链到 natour.naughtyamerica.com。这条片列在该频道下。",
+    rights_basis:
+      "上传者是 XVideos 上的 Naughty America 官方频道 https://www.xvideos.com/naughty-america ，频道页指向 naughtyamerica.com 的导览域。播放用 XVideos 官方嵌入 embedframe/olhdpdt1a02，不下载文件。Briana Moon 生于 1996-12-25（IMDb nm8860101，亦名 Briana Banderas），Ryan McLane 生于 1982-09-24（IMDb nm3692318）。核对日期 2026-12-16。",
+    caption: "Naughty America 官方频道上的完整一场。时长 18:44。不自动播放。",
+    duration: "18:44",
+    durationSeconds: 1124,
+    age_gate_type: "none",
+    verifiedOn: "2026-12-16",
+  },
+  {
+    id: "naughty-lolly-dames-kaby-snow",
+    title: "Sexy wife Lolly Dames is feelin hot and horny while her husband's away, its time she comes out and plays",
+    studio: "Naughty America",
+    content_type: "adult_scene",
+    performers: { female: "Lolly Dames", male: "Kaby Snow" },
+    channelName: "Naughty America",
+    channelUrl: "https://www.xvideos.com/naughty-america",
+    watchUrl:
+      "https://www.xvideos.com/video.olhdpca27ad/sexy_wife_lolly_dames_is_feelin_hot_and_horny_while_her_husband_s_away_its_time_she_comes_out_and_plays",
+    embedUrl: "https://www.xvideos.com/embedframe/olhdpca27ad",
+    corroboration:
+      "XVideos 官方频道排行里的 Naughty America 频道。频道页链到 natour.naughtyamerica.com。这条片列在该频道下。",
+    rights_basis:
+      "上传者是 XVideos 上的 Naughty America 官方频道 https://www.xvideos.com/naughty-america ，频道页指向 naughtyamerica.com 的导览域。播放用 XVideos 官方嵌入 embedframe/olhdpca27ad，不下载文件。Lolly Dames 生于 1987-11-01（IMDb nm12480431），Kaby Snow 生于 1994-03-02（多份成人资料库一致，男演员）。核对日期 2026-12-16。",
+    caption: "Naughty America 官方频道上的完整一场。时长 17:39。不自动播放。",
+    duration: "17:39",
+    durationSeconds: 1059,
+    age_gate_type: "none",
+    verifiedOn: "2026-12-16",
+  },
+];
 
 export const rejectedEmbeds: RejectedEmbed[] = [
   {
     id: "chloe-toy-live-qa",
     title: "Live Q&A With Chloe Toy",
     where: "https://www.youtube.com/watch?v=m7LaqhMAj6U",
-    missing: "频道能对上，时长 25:30，是完整问答。YouTube 官方嵌入打开后写着 age-restricted，只在 YouTube 站内可看。在本站页面里点击播放，currentTime 仍是 0。不能放进页面，否则页面上会出现年龄限制。核对日期 2026-12-16。",
+    missing: "内容类型不对：这是直播问答，不是男女整场。另外官方嵌入点了也不播放，currentTime 停在 0。核对日期 2026-12-16。",
   },
   {
     id: "honour-may-live-qa",
     title: "Live Q&A with Honour May",
     where: "https://www.youtube.com/watch?v=bZcXDG6RkeQ",
-    missing: "频道能对上，时长 21:07。官方嵌入同样被 YouTube 标成 age-restricted，点击后不播放。核对日期 2026-12-16。",
+    missing: "内容类型不对：这是直播问答，不是男女整场。另外官方嵌入点了也不播放，currentTime 停在 0。核对日期 2026-12-16。",
   },
   {
     id: "natalia-forrest-live-qa",
     title: "Live Q&A With Natalia Forrest",
     where: "https://www.youtube.com/watch?v=zfTi2l_Tnyg",
-    missing: "频道能对上，频道时长标 21:26。官方嵌入被 YouTube 标成 age-restricted，点击后不播放。核对日期 2026-12-16。",
+    missing: "内容类型不对：这是直播问答，不是男女整场。另外官方嵌入点了也不播放，currentTime 停在 0。核对日期 2026-12-16。",
   },
   {
     id: "oas-homepage-tour",
@@ -159,19 +255,10 @@ export const rejectedEmbeds: RejectedEmbed[] = [
   },
 ];
 
-function assertRecord(item: OfficialEmbed) {
-  if (!item.rights_basis.trim()) {
-    throw new Error(`empty rights_basis: ${item.id}`);
-  }
-  if (!item.embedUrl.startsWith("https://www.youtube.com/embed/")) {
-    throw new Error(`embed is not the official iframe: ${item.id}`);
-  }
-  if (/\.mp4|\.mov|\.m3u8/i.test(item.embedUrl)) {
-    throw new Error(`direct media link: ${item.id}`);
-  }
+for (const item of officialEmbeds) {
+  const check: OfficialEmbed[] = [];
+  storeOfficialEmbed(item, check);
 }
-
-for (const item of officialEmbeds) assertRecord(item);
 for (const item of rejectedEmbeds) {
   if (!item.missing.trim()) throw new Error(`rejected item missing evidence: ${item.id}`);
 }
