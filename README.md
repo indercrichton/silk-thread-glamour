@@ -14,4 +14,4 @@ npm install && npm run dev
 
 ## 照片
 
-当代照片来自出版者放在联盟站上的公开试看册。同一套会放进多帧，水印保留，并链回原页。历史肖像是权利人释放到 CC BY-SA 3.0 的 Bettie Page 宣传照。
+当代照片来自出版者放在联盟站上的公开试看册。同一套会放进多帧，水印保留，并链回原页。人物是 Chloe Toy、Holly Gibbons、Natalia Forrest、Honour May，以及权利人释放到 CC BY-SA 3.0 的 Bettie Page 宣传肖像。公开试看索引里没有可嵌入的官方短预告，会员区的成片不放。

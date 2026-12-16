@@ -4,6 +4,7 @@ export type LineageEvent = {
   text: string;
   href?: string;
   studio?: string;
+  stills?: string[];
 };
 
 export const lineage: LineageEvent[] = [
@@ -13,6 +14,7 @@ export const lineage: LineageEvent[] = [
     text: "1955年1月她是《花花公子》的月份海报女郎。这一支美国海报后来被“古典”这个词反复引用。",
     href: "/studios/pinup",
     studio: "pinup",
+    stills: ["bettie-page"],
   },
   {
     year: "1957",
@@ -48,12 +50,14 @@ export const lineage: LineageEvent[] = [
     text: "联盟目录把这个英国轻挑站的开始写在2002年。公司 OT Publishing Limited 于2003年11月19日注册，地点在达特福德。衣服、丝袜和一套套的更新，取代了月度画报。",
     href: "/studios/onlytease",
     studio: "onlytease",
+    stills: ["chloe-silver", "honour-dress", "holly-evening"],
   },
   {
     year: "2007—2009",
     title: "一个网络按面料拆开",
     text: "Only-Opaques 在2007年4月，Only-Secretaries 在2008年3月，OnlySilkAndSatin 在2009年2月。同一种棚拍被拆成不透明、秘书、丝与缎。",
     href: "/map",
+    stills: ["opq-holly-gloss", "sec-honour-argyle", "silk-honour-green"],
   },
   {
     year: "2009 / 2010",
@@ -61,6 +65,7 @@ export const lineage: LineageEvent[] = [
     text: "联盟页写2009年5月。2010年2月的新闻稿宣布它作为 OnlyTease 的延伸上线，方向是着丝袜的艺术裸体。两份记录都留下。",
     href: "/studios/art-lingerie",
     studio: "art-lingerie",
+    stills: ["art-chloe-floral", "art-holly-garter", "art-honour-garter"],
   },
   {
     year: "2011年9月",
@@ -68,6 +73,7 @@ export const lineage: LineageEvent[] = [
     text: "Layered-Nylons 在联盟目录里的上线月份是2011年9月。命题是连裤袜和长筒袜叠在一起。",
     href: "/studios/layered-nylons",
     studio: "layered-nylons",
+    stills: ["lay-holly-garter", "lay-honour-desk", "lay-nat-stair"],
   },
   {
     year: "2016年9月2日",
@@ -75,6 +81,7 @@ export const lineage: LineageEvent[] = [
     text: "关于页写明这一天上线，后来停止单站订阅，旧作并入 OnlyAllSites。学院制服和啦啦队写在他们的范围里，但不进入本图志的影像。",
     href: "/studios/only-costumes",
     studio: "only-costumes",
+    stills: ["oc-chloe-cowboy", "oc-honour-police", "oc-holly-barre"],
   },
   {
     year: "2017",

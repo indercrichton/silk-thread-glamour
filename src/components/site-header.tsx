@@ -20,6 +20,7 @@ import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/s
 import { cn } from "@/lib/utils";
 
 const links = [
+  { href: "/scenes", label: "整场" },
   { href: "/studios", label: "棚社" },
   { href: "/map", label: "星图" },
   { href: "/glossary", label: "词表" },

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Mast } from "@/components/mast";
+import { StillFrame } from "@/components/still-frame";
 import { models } from "@/data/models";
 import { stills } from "@/data/stills";
 
@@ -26,8 +27,13 @@ export default function ColophonPage() {
         stillId="holly-office"
         kicker="来源与边界"
         title="写得下的才写，放得进的才放。"
-        lede="丝缕图志是独立的视觉阅读，不是任何棚社的官方产品。照片来自公开试看册和一份已授权的海报肖像。没有可播放的视频，没有会员区复制，没有偷拍。"
+        lede="丝缕图志是独立的视觉阅读，不是任何棚社的官方产品。一部分照片来自 oascash.com 的联盟试看索引，那不是片商自己的网站。另一部分来自各站官方模特页。没有可播放的视频，没有会员区复制，没有偷拍。"
       />
+      <section className="grid gap-6 px-5 py-8 sm:grid-cols-2 lg:grid-cols-3 md:px-10">
+        {["ot-chloe-grey", "osec-holly-mirror", "silk-nat-robe", "opq-nat-teal", "art-honour-red", "lay-chloe-grey"].map((id) => (
+          <StillFrame key={id} id={id} />
+        ))}
+      </section>
       <div className="grid gap-10 px-5 py-10 md:grid-cols-2 md:px-10">
         <section>
           <h2 className="font-serif text-2xl">文字从哪里来</h2>
