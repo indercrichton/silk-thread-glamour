@@ -127,6 +127,36 @@ export const rejectedEmbeds: RejectedEmbed[] = [
     where: "https://www.layered-nylons.com/models/holly-gibbons/",
     missing: "卡片写着 Video，点进去仍是模特页；View Full Set 去到 /join。没有公开的官方嵌入。",
   },
+  {
+    id: "holly-layered-2026-12-16",
+    title: "Holly Gibbons，2026年12月16日，Video",
+    where: "https://www.layered-nylons.com/ 首页卡片，链到 https://www.layered-nylons.com/models/holly-gibbons/",
+    missing: "模特页没有播放器。View Full Set 去到 /join。没有公开的官方嵌入。",
+  },
+  {
+    id: "chloe-ot-2025-12-05",
+    title: "Chloe Toy，2025年12月5日，Video",
+    where: "https://www.onlytease.com/models/chloe-toy/",
+    missing: "模特页没有播放器。View Full Set 去到 /join。没有公开的官方嵌入。",
+  },
+  {
+    id: "natalia-silk-2026-04-12",
+    title: "Natalia Forrest，2026年4月12日，Video",
+    where: "https://www.onlysilkandsatin.com/models/natalia-forrest/",
+    missing: "模特页没有播放器。View Full Set 去到 /join。没有公开的官方嵌入。",
+  },
+  {
+    id: "honour-sec-2024-07-03",
+    title: "Honour May，2024年7月3日，Video",
+    where: "https://www.only-secretaries.com/models/honour-may/",
+    missing: "模特页没有播放器。View Full Set 去到 /join。没有公开的官方嵌入。",
+  },
+  {
+    id: "onlytease-wp-embed",
+    title: "OnlyTease 首页的 WordPress 官方嵌入",
+    where: "https://www.onlytease.com/wp-json/oembed/1.0/embed 给出的 iframe，地址 https://www.onlytease.com/embed/",
+    missing: "这是整页嵌入，不是一套完整视频。嵌入页里唯一的视频是首页短片 ot-tour.mp4，直接文件，此前抽帧有白过膝袜，时长也不是完整套组。",
+  },
 ];
 
 function assertRecord(item: OfficialEmbed) {
