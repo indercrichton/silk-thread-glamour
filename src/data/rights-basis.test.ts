@@ -15,6 +15,7 @@ const sample: OfficialEmbed = {
   caption: "样例",
   duration: "20:00",
   durationSeconds: 1200,
+  poster: "/scenes/example.jpg",
   age_gate_type: "click_confirm",
   verifiedOn: "2026-12-16",
 };

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import type { OfficialEmbed } from "@/data/official-embeds";
 
@@ -37,7 +38,7 @@ export function OfficialEmbedPlayer({ item }: { item: OfficialEmbed }) {
   }
 
   return (
-    <figure className="border border-ink/15 bg-paper">
+    <figure className="grid items-start gap-6 border border-ink/15 bg-paper lg:grid-cols-[minmax(0,1.6fr)_22rem]">
       {phase === "ready" && started ? (
         <iframe
           src={item.embedUrl}
@@ -51,12 +52,12 @@ export function OfficialEmbedPlayer({ item }: { item: OfficialEmbed }) {
         <button
           type="button"
           onClick={() => setStarted(true)}
-          className="flex aspect-video w-full flex-col items-start justify-end bg-ink px-5 py-6 text-left text-paper"
+          className="group relative block aspect-video w-full overflow-hidden bg-ink text-left text-paper"
         >
-          <span className="font-ui text-[11px] tracking-[0.22em] text-blush uppercase">播放</span>
-          <span className="mt-2 font-serif text-2xl">点一下再打开官方播放器</span>
-          <span className="mt-2 max-w-xl text-sm leading-relaxed text-paper/80">
-            播放器里如果出现平台自己的年龄确认，由你点。页面不会替你点，也不会另加一道年龄门。
+          <Image src={item.poster} alt="" fill className="object-cover" sizes="60vw" />
+          <span className="absolute inset-x-0 bottom-0 bg-ink/80 px-5 py-4">
+            <span className="font-ui text-[11px] tracking-[0.22em] text-blush uppercase">打开官方播放器</span>
+            <span className="mt-1 block text-sm text-paper/85">点封面。平台自己的年龄确认留在播放器里。</span>
           </span>
         </button>
       ) : (
@@ -77,7 +78,7 @@ export function OfficialEmbedPlayer({ item }: { item: OfficialEmbed }) {
         </div>
       )}
       <figcaption className="space-y-2 px-4 py-4">
-        <p className="font-ui text-[11px] tracking-[0.22em] text-blush uppercase">官方嵌入 · {item.duration}</p>
+        <p className="font-ui text-[11px] tracking-[0.22em] text-blush uppercase">{item.studio} · {item.duration}</p>
         {phase === "down" ? null : <p className="font-serif text-2xl">{item.title}</p>}
         {phase === "down" ? null : (
           <p className="text-sm leading-relaxed text-ink/80">

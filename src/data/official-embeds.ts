@@ -16,6 +16,7 @@ export type OfficialEmbed = {
   caption: string;
   duration: string;
   durationSeconds: number;
+  poster: string;
   age_gate_type: AgeGateType;
   verifiedOn: string;
 };
@@ -86,6 +87,7 @@ export const officialEmbeds: OfficialEmbed[] = [
     caption: "Brazzers 官方频道上的完整一场。时长 10:41。不自动播放。",
     duration: "10:41",
     durationSeconds: 641,
+    poster: "/scenes/jessica-sodi.jpg",
     age_gate_type: "none",
     verifiedOn: "2026-12-16",
   },
@@ -106,6 +108,7 @@ export const officialEmbeds: OfficialEmbed[] = [
     caption: "Naughty America 官方频道上的完整一场。时长 18:44。不自动播放。",
     duration: "18:44",
     durationSeconds: 1124,
+    poster: "/scenes/briana-moon.jpg",
     age_gate_type: "none",
     verifiedOn: "2026-12-16",
   },
@@ -127,6 +130,7 @@ export const officialEmbeds: OfficialEmbed[] = [
     caption: "Naughty America 官方频道上的完整一场。时长 17:39。不自动播放。",
     duration: "17:39",
     durationSeconds: 1059,
+    poster: "/scenes/lolly-dames.jpg",
     age_gate_type: "none",
     verifiedOn: "2026-12-16",
   },
